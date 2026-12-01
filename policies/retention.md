@@ -9,13 +9,14 @@ title: Retention and deletion
 summary: How long Greypillar keeps each kind of record, what happens at the end, and how to ask for deletion sooner. Each section has its plain meaning in the margin. If the two differ, the clause governs.
 banner: ""
 record:
-  Version: "1.0"
+  Version: "1.1"
   State: In force
   Effective: On the opening of greypillar.ai
-  Updated: 14 November 2026
+  Updated: 1 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
 changes:
+  - {version: "1.1", date: "1 December 2026", text: "Security logs of Greypillar's own systems: kept 90 days, longer only while an incident needs them (section 3)."}
   - {version: "1.0", date: "14 November 2026", text: "First published version, in force from the opening of greypillar.ai."}
 sources:
   - {n: 1, text: "Personal Data Protection Act B.E. 2562 (2019), unofficial English translation (KMUTT copy), sections 33, 34 and 37(3)", href: "https://cc.kmutt.ac.th/Files/Act%20Eng/personal-data-protection-act-2019-en.pdf"}
@@ -69,6 +70,7 @@ Table: Retention schedule for Start and analytics
 | Our replies to a Start request | Google Workspace | 12 months after last contact | Deleted by hand. See 2.3 |
 | "Tell me when my workspace can open": your name, email and that you asked | Greypillar's intake server, in Helsinki | Until you take back your consent, or until we have sent that message. You can take back this consent without deleting your Start request | Deleted. The request stays, if you have one, until its own period ends |
 | The bot check result and its IP address | Cloudflare | The provider's standard period. We do not keep it ourselves | Deleted by the provider |
+| Security logs of our own systems: IP address, time, request and result, with none of your workspace content | Greypillar's intake server, in Helsinki | 90 days. Longer only while an incident needs them. See 6 | Deleted |
 | Session replays and heatmaps, only with your yes | PostHog EU cloud, Frankfurt | 30 days[^2] | Deleted by PostHog |
 | Aggregate analytics events | PostHog EU cloud, Frankfurt | 12 months | Deleted by PostHog |
 
@@ -89,6 +91,7 @@ Table: Retention schedule for Start and analytics
 | Our replies to a Start request | Google Workspace | 12 months after last contact | Deleted by hand. See 2.3 |
 | "Tell me when my workspace can open": your name, email and that you asked | Greypillar's intake server, in Helsinki | Until you take back your consent, or until we have sent that message. You can take back this consent without deleting your Start request | Deleted. The request stays, if you have one, until its own period ends |
 | The bot check result and its IP address | Cloudflare | The provider's standard period. We do not keep it ourselves | Deleted by the provider |
+| Security logs of our own systems: IP address, time, request and result, with none of your workspace content | Greypillar's intake server, in Helsinki | 90 days. Longer only while an incident needs them. See 6 | Deleted |
 | Session replays and heatmaps, only with your yes | PostHog EU cloud, Frankfurt | 30 days[^2] | Deleted by PostHog |
 | Aggregate analytics events | PostHog EU cloud, Frankfurt | 12 months | Deleted by PostHog |
 

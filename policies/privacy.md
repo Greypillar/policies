@@ -9,13 +9,14 @@ title: Privacy notice
 summary: How Greypillar handles personal information when you visit greypillar.ai, send a request through Start, or write to us. Each section has its plain meaning in the margin. If the two differ, the clause governs.
 banner: ""
 record:
-  Version: "1.1"
+  Version: "1.2"
   State: In force
   Effective: On the opening of greypillar.ai
-  Updated: 15 November 2026
+  Updated: 1 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
 changes:
+  - {version: "1.2", date: "1 December 2026", text: "Security logs of Greypillar's own systems named, with their purpose and ground (the tables in 3 and 4). How long they are kept is in Retention."}
   - {version: "1.1", date: "15 November 2026", text: "No analytics for visitors in the EU, the EEA, the UK and Switzerland (6.2, the tables in 3 and 4); when a representative there is appointed (1.5)."}
   - {version: "1.0", date: "14 November 2026", text: "First published version, in force from the opening of greypillar.ai."}
 sources:
@@ -72,6 +73,7 @@ Table: What we collect
 | Every visitor | The light level you chose. It stays in your browser and is never sent to us | Saved in your browser's local storage. See [Cookies](/legal/cookies) |
 | People who use Start, when it opens | What you write, one file if you add one (with its name, type and size, and a checksum of its contents), your name and your work email | You send it when you press Send |
 | People who use Start, when it opens | The result of a bot check, your IP address and signals from your browser, which Cloudflare reads | Cloudflare Turnstile runs on the Start page and when you press Send |
+| People who use Start, when it opens | Security logs of our own systems, which record your IP address, the time, the request and its result. They hold none of what you write | Recorded by Greypillar's intake server in Helsinki, to keep it secure |
 | People who ask to hear when their workspace can open, when Start opens | Your name and email, and that you asked | You tick a separate box |
 | People who write to us | Your email address, your name if you give it, and what you write | You send it |
 
@@ -96,6 +98,7 @@ Table: What we collect
 | Every visitor | The light level you chose. It stays in your browser and is never sent to us | Saved in your browser's local storage. See [Cookies](/legal/cookies) |
 | People who use Start | What you write, one file if you add one (with its name, type and size, and a checksum of its contents), your name and your work email | You send it when you press Send |
 | People who use Start | The result of a bot check, your IP address and signals from your browser, which Cloudflare reads | Cloudflare Turnstile runs on the Start page and when you press Send |
+| People who use Start | Security logs of our own systems, which record your IP address, the time, the request and its result. They hold none of what you write | Recorded by Greypillar's intake server in Helsinki, to keep it secure |
 | People who ask to hear when their workspace can open | Your name and email, and that you asked | You tick a separate box |
 | People who write to us | Your email address, your name if you give it, and what you write | You send it |
 
@@ -113,7 +116,7 @@ Table: Purposes and legal grounds
 
 | Purpose | Information | GDPR ground | PDPA ground |
 |---|---|---|---|
-| Serve the website, keep it running and protect it from abuse | Network and server records | Legitimate interests, Art. 6(1)(f). Our interest is a site that works and resists abuse | Legitimate interests, s.24(5) |
+| Serve the website, keep it running and protect it from abuse | Network and server records, and the security logs of our own systems | Legitimate interests, Art. 6(1)(f). Our interest is a site that works and resists abuse | Legitimate interests, s.24(5) |
 | Understand, in aggregate, how the site is used by visitors outside the EU, the EEA, the UK and Switzerland | Analytics without cookies | Legitimate interests, Art. 6(1)(f). Our interest is a site people can use | Legitimate interests, s.24(5) |
 | Improve the website from recordings | Session replay and heatmaps | Consent, Art. 6(1)(a) | Consent, s.19 |
 | Keep Start free of bots and abuse | The bot check result, IP address and browser signals | Legitimate interests, Art. 6(1)(f). Our interest is a form that works and resists abuse | Legitimate interests, s.24(5) |

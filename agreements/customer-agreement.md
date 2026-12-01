@@ -9,14 +9,15 @@ title: Customer agreement
 summary: The standing agreement for using Greypillar and for work Greypillar runs. It is the Common Paper Cloud Service Agreement, version 3.0, with Greypillar's own terms set out as named changes on its cover page.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.1"
+  Version: "0.2"
   State: Draft
   Effective: Not set
-  Updated: 14 November 2026
+  Updated: 1 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
+  - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper Cloud Service Agreement Standard Terms, version 3.0 (CC BY 4.0)", href: "https://commonpaper.com/standards/cloud-service-agreement/3.0"}
@@ -111,7 +112,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 ## 6 Your content, and what Greypillar learns {#content status=planned decides}
 
-> In plain words: Your content is used only to serve you. We do not train models on it. We keep only counts and timings that contain none of your content and cannot identify you. If you ever contribute data, you decide each time, in writing.
+> In plain words: Your content is used only to serve you. We do not train models on it. From your workspace content, we keep only counts and timings that contain none of it. If you ever contribute data, you decide each time, in writing.
 
 6.1 This section changes Standard Terms Sections 1.4 and 1.5.
 
