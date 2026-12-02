@@ -9,14 +9,15 @@ title: Pilot agreement
 summary: The agreement for a 30-day paid pilot, in which Greypillar sets up and carries one real piece of a customer's work. It is the Common Paper Pilot Agreement, version 1.1, with Greypillar's own terms set out as named changes on its order form.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.1"
+  Version: "0.2"
   State: Draft
   Effective: Not set
-  Updated: 14 November 2026
+  Updated: 1 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Pilot Agreement, version 1.1
 changes:
+  - {version: "0.2", date: "1 December 2026", text: "Section 9's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper Pilot Agreement Standard Terms, version 1.1 (CC BY 4.0)", href: "https://commonpaper.com/standards/pilot-agreement/1.1"}
@@ -151,7 +152,7 @@ Table: Order Form (Common Paper Pilot Agreement cover page, version 1.1)
 
 ## 9 Your content, and what Greypillar learns {#content status=planned}
 
-> In plain words: Your content is used only for your pilot. We do not train models on it. We keep only counts and timings that contain none of your content and cannot identify you.
+> In plain words: Your content is used only for your pilot. We do not train models on it. From your workspace content, we keep only counts and timings that contain none of it.
 
 9.1 This section replaces Standard Terms Sections 1.4 and 1.5.
 
