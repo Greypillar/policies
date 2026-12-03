@@ -9,14 +9,15 @@ title: Pilot agreement
 summary: The agreement for a 30-day paid pilot, in which Greypillar sets up and carries one real piece of a customer's work. It is the Common Paper Pilot Agreement, version 1.1, with Greypillar's own terms set out as named changes on its order form.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.2"
+  Version: "0.3"
   State: Draft
   Effective: Not set
-  Updated: 1 December 2026
+  Updated: 3 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Pilot Agreement, version 1.1
 changes:
+  - {version: "0.3", date: "3 December 2026", text: "Section 5: acts toward others for Customer, and acts outside Customer's limit (ratify or refuse within five Working Days, silence counts as refusal, who bears a refused act, acts the law requires in writing). Pending counsel."}
   - {version: "0.2", date: "1 December 2026", text: "Section 9's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -98,7 +99,7 @@ Table: Order Form (Common Paper Pilot Agreement cover page, version 1.1)
 
 ## 5 Who answers for the work {#who-answers status=planned}
 
-> In plain words: Greypillar answers for the pilot within the written scope, and the order names the role that answers for it. Acts the law reserves for licensed professionals stay with them. Your decisions stay yours.
+> In plain words: Greypillar answers for the pilot within the written scope, and the order names the role that answers for it. Acts the law reserves for licensed professionals stay with them. Your decisions stay yours. When our software acts toward others for you, it acts as your instrument, inside your limits, and never claims more authority than you gave it. If an act ever goes past your limit, we tell you within a working day, and you have five working days to ratify or refuse it. Silence counts as a refusal. If our system failed to keep your limit, we bear the act. If your own setting or approval caused it, you do.
 
 5.1 The pilot is work Greypillar runs. Greypillar answers to Customer for the Stated Result within the Written Scope, and the Accountable Lead is Customer's point of contact for it.
 
@@ -109,6 +110,26 @@ Table: Order Form (Common Paper Pilot Agreement cover page, version 1.1)
 5.4 Each Greypillar agent that writes to a person says that it is an AI agent and says who is responsible for it. Customer may ask for a person at Greypillar at any time, and the Accountable Lead or another person replies.
 
 5.5 Greypillar will not, on Customer's behalf, send, pay, commit, delete or file anything that cannot be undone, without the approval of a person Customer has authorised, given for that step or in advance within limits stated in the Written Scope.
+
+5.6 **Acts toward others.** When Greypillar's software acts toward another party for Customer, it acts as Customer's instrument, within the limits stated in the Written Scope. Each act within those limits is Customer's act. Greypillar does not act in its own name for Customer.
+
+5.7 **Limits shown, and kept.** The software shows the other party only what each act needs, the act and its amount, unless Customer chooses to show more. It never states its own authority beyond what Customer has set, and it refuses any act above Customer's limit.
+
+5.8 **An act outside the limit.** If an act goes outside Customer's limit anyway, Greypillar will tell Customer within one Working Day, with the record of what was shown and done. Customer then has five Working Days to ratify or refuse it.
+
+- (a) Customer's decision is recorded either way.
+- (b) If Customer does not decide in time, the act counts as refused between the parties. Silence is never treated as approval.
+- (c) When Customer has ratified the same kind of act for the same counterparty three times, Greypillar will ask Customer to widen the limit or to record that it will not. A pattern of approvals is never left to become an unstated practice.
+
+5.9 **Who bears an act Customer refuses.**
+
+- (a) If the act went outside the limit because Greypillar's software or people failed to keep to a limit Customer had set correctly, Greypillar bears it. It answers to Customer and to the other party, and holds Customer harmless against that party's claim, within section 16.
+- (b) If the act went outside the limit because of Customer's own instruction, configuration or approval, for example a limit entered wrongly or an approval given by Customer's staff, Customer bears it and holds Greypillar harmless against the other party's claim.
+- (c) If the other party was shown the limit and so knew the act exceeded it, the act does not bind Customer, and neither party owes the other for it.
+
+5.10 **Acts the law requires in writing.** Where Applicable Laws require an act, or the authority for it, to be in writing (for example, under Thai law, a sale of goods of 20,000 baht or more), Customer's authority for that kind of act is a written instrument Customer signs, electronically if it wishes. Greypillar may show the other party an extract that proves the scope without showing Customer's other limits.
+
+5.11 Nothing in this section limits a liability that Applicable Laws do not allow to be limited (section 16).
 
 ## 6 Fee and credit {#fee status=planned}
 

@@ -9,14 +9,15 @@ title: Customer agreement
 summary: The standing agreement for using Greypillar and for work Greypillar runs. It is the Common Paper Cloud Service Agreement, version 3.0, with Greypillar's own terms set out as named changes on its cover page.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.2"
+  Version: "0.3"
   State: Draft
   Effective: Not set
-  Updated: 1 December 2026
+  Updated: 3 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
+  - {version: "0.3", date: "3 December 2026", text: "Section 5: acts toward others for Customer, and acts outside Customer's limit (ratify or refuse within five Working Days, silence counts as refusal, who bears a refused act, acts the law requires in writing). Pending counsel."}
   - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -102,13 +103,33 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 ## 5 Nothing irreversible without your yes {#your-yes status=planned decides}
 
-> In plain words: You approve each irreversible step, once or in advance within limits you set. Past those limits it comes back to you. You also set a ceiling on total spending, and nothing goes past it without a separate yes.
+> In plain words: You approve each irreversible step, once or in advance within limits you set. Past those limits it comes back to you. You also set a ceiling on total spending, and nothing goes past it without a separate yes. When our software acts toward others for you, it acts as your instrument, inside your limits, and never claims more authority than you gave it. If an act ever goes past your limit, we tell you within a working day, and you have five working days to ratify or refuse it. Silence counts as a refusal. If our system failed to keep your limit, we bear the act. If your own setting or approval caused it, you do.
 
 5.1 Greypillar will not take, and will not configure the Product to take, an Irreversible Step on Customer's behalf without the approval of a person Customer has authorised. An "Irreversible Step" is an action of the Product or of work Greypillar runs that sends, pays, commits, deletes, or files something that cannot be undone within the undo window the Product states before the step. Customer may approve a step individually or give a Standing Approval on the Order Form or in the Product, within stated limits. A step outside those limits returns to Customer. If no authorised person answers, the step waits, unless Customer has named a fallback.
 
 5.2 **Spending Ceiling.** The Order Form may set a Spending Ceiling. It covers Customer's total committed spending under the Agreement, including work that is running and charges not yet received. Greypillar will not incur a charge that would take Customer over the Spending Ceiling without a separate approval from a person Customer has authorised for that purpose. The Order Form may also set an Emergency Allowance that Greypillar may use, within its stated amount and purpose, before that approval, and Greypillar will report each such use within one Working Day.
 
 5.3 Where a charge varies with use, the Product shows the expected charge before the work runs, using the same rating rule as the final charge.
+
+5.4 **Acts toward others.** When Greypillar's software acts toward another party for Customer, it acts as Customer's instrument, within the limits of Customer's Standing Approvals. Each act within those limits is Customer's act. Greypillar does not act in its own name for Customer.
+
+5.5 **Limits shown, and kept.** The software shows the other party only what each act needs, the act and its amount, unless Customer chooses to show more. It never states its own authority beyond what Customer has set, and it refuses any act above Customer's limit.
+
+5.6 **An act outside the limit.** If an act goes outside Customer's limit anyway, Greypillar will tell Customer within one Working Day, with the record of what was shown and done. Customer then has five Working Days to ratify or refuse it in the Product.
+
+- (a) Customer's decision is recorded either way.
+- (b) If Customer does not decide in time, the act counts as refused between the parties. Silence is never treated as approval.
+- (c) When Customer has ratified the same kind of act for the same counterparty three times, Greypillar will ask Customer to widen the limit or to record that it will not. A pattern of approvals is never left to become an unstated practice.
+
+5.7 **Who bears an act Customer refuses.**
+
+- (a) If the act went outside the limit because Greypillar's software or people failed to keep to a limit Customer had set correctly, Greypillar bears it. It answers to Customer and to the other party, and holds Customer harmless against that party's claim, within section 20.
+- (b) If the act went outside the limit because of Customer's own instruction, configuration or approval, for example a limit entered wrongly or an approval given by Customer's staff, Customer bears it and holds Greypillar harmless against the other party's claim.
+- (c) If the other party was shown the limit and so knew the act exceeded it, the act does not bind Customer, and neither party owes the other for it.
+
+5.8 **Acts the law requires in writing.** Where Applicable Laws require an act, or the authority for it, to be in writing (for example, under Thai law, a sale of goods of 20,000 baht or more), Customer's authority for that kind of act is a written instrument Customer signs, electronically if it wishes. Greypillar may show the other party an extract that proves the scope without showing Customer's other limits.
+
+5.9 Nothing in this section limits a liability that Applicable Laws do not allow to be limited (section 20).
 
 ## 6 Your content, and what Greypillar learns {#content status=planned decides}
 
