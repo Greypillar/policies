@@ -9,14 +9,15 @@ title: AI addendum
 summary: The terms for the AI in Greypillar. Your inputs and outputs are yours, nothing trains a model unless you sign a specific grant, generated work proposes and a person commits it, and agents say what they are. It is the Common Paper AI Addendum, version 1.0, with Greypillar's own terms.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.1"
+  Version: "0.2"
   State: Draft
   Effective: Not set
-  Updated: 14 November 2026
+  Updated: 5 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper AI Addendum, version 1.0
 changes:
+  - {version: "0.2", date: "5 December 2026", text: "Section 10: a claim that Output infringes is not a claim that the service infringes; the Product states, line by line, whether the model provider's own indemnity conditions are met (founder decision FI-4866)."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper AI Addendum Standard Terms, version 1.0 (CC BY 4.0)", href: "https://commonpaper.com/standards/ai-addendum/1.0/"}
@@ -128,9 +129,11 @@ Table: Variables (Common Paper AI Addendum cover page, version 1.0)
 
 ## 10 No indemnity for output {#indemnity status=planned}
 
-> In plain words: Some providers promise to defend you if their AI's output infringes someone's rights. Greypillar does not offer that for output. The agreement's promise to defend you if the service itself infringes still covers the AI in it. A person checks work Greypillar runs before it is sent.
+> In plain words: Some providers promise to defend you if their AI's output infringes someone's rights. Greypillar does not offer that for output yet. The agreement's promise to defend you if the service itself infringes covers the service Greypillar built, not what a model writes. For each line, the product shows whether the model provider's own promise to you still applies. A person checks work Greypillar runs before it is sent.
 
-10.1 The Variables set no Covered Claims for Output. Greypillar offers no indemnity for Output. This does not reduce any indemnity the Agreement gives for the Cloud Service or Product, which covers the AI System and Models as part of it.
+10.1 The Variables set no Covered Claims for Output. Greypillar offers no indemnity for Output. This does not reduce any indemnity the Agreement gives for the Cloud Service or Product. A claim that Output infringes is not a claim that the Cloud Service or Product infringes.
+
+10.2 Where Customer uses a model under its own agreement with the model's provider, that provider's indemnity, if any, runs to Customer under that agreement. For each line of the Order Form, the Product states, from its records, whether the line meets the conditions the provider sets for that indemnity, such as filters left on and Output not modified. That statement is a statement of fact, not a promise that the provider will indemnify.
 
 # Signature
 

@@ -9,14 +9,15 @@ title: Customer agreement
 summary: The standing agreement for using Greypillar and for work Greypillar runs. It is the Common Paper Cloud Service Agreement, version 3.0, with Greypillar's own terms set out as named changes on its cover page.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.2"
+  Version: "0.3"
   State: Draft
   Effective: Not set
-  Updated: 1 December 2026
+  Updated: 5 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
+  - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant (founder decisions FI-4865 to FI-4869): the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment or in health or safety. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet (D62)."}
   - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -60,9 +61,9 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 | Chosen Courts | None. Disputes are resolved under section 21 (Disputes), which replaces the second sentence of Standard Terms Section 12.3. |
 | Provider Covered Claims | Any action, proceeding, or claim that the Cloud Service, when used by Customer according to the terms of the Agreement, violates, misappropriates, or otherwise infringes upon anyone else's intellectual property or other proprietary rights. |
 | Customer Covered Claims | Any action, proceeding, or claim that (1) the Customer Content, when used according to the terms of the Agreement, violates, misappropriates, or otherwise infringes upon anyone else's intellectual property or other proprietary rights; or (2) results from Customer's breach or alleged breach of Section 2.1 (Restrictions on Customer) or of the Acceptable use policy. |
-| General Cap Amount | 1x the Fees paid or payable by Customer to Provider in the 12 month period immediately before the claim. |
-| Supercap | None. |
-| Increased Claims | None. |
+| General Cap Amount | 1x the Fees paid or payable by Customer to Provider under the Agreement in the 12 month period immediately before the first event giving rise to liability, counted before any refund or credit. |
+| Supercap | The greater of 2x the General Cap Amount and US$[amount set by Greypillar before the first Order Form]. |
+| Increased Claims | Provider Covered Claims (Greypillar's obligations to defend and pay for claims that the Cloud Service infringes). |
 | Uncapped Claims | Notwithstanding anything to the contrary, the following claims are not subject to the General Cap Amount: (a) death, bodily harm, or personal injury; (b) a party's fraud, gross negligence, or willful misconduct; (c) Customer's obligation to pay Fees properly due, and Greypillar's obligation to pay a refund due under the Agreement; (d) any liability that Applicable Laws do not allow to be limited. |
 | DPA | The Greypillar Data Processing Agreement at /legal/dpa, in the version current on the Order Date, applies to every Order Form and is accepted with it. |
 | AI Addendum | The Greypillar AI Addendum at /legal/ai-addendum applies to every Order Form and is accepted with it. |
@@ -78,27 +79,37 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 > In plain words: Greypillar sells to organisations, not to consumers. It is early. You know that when you sign, and Greypillar will not pretend otherwise.
 
-3.1 Customer enters into the Agreement for the purposes of its trade, business, craft, or profession, and not as a consumer. The person accepting for Customer represents that they have authority to bind Customer.
+3.1 Customer enters into the Agreement for the purposes of its trade, business, craft, or profession, and not as a consumer. A sole trader or a one-person business buying for its work is a business customer. Greypillar does not yet offer the Product for personal, family, or household use. The person accepting for Customer represents that they have authority to bind Customer.
 
 3.2 Customer acknowledges the stage of the service when the Agreement is formed. At the date of this version: {claim:status.public_service} {claim:status.customers} The Order Form states what of the Cloud Service is available on the Order Date. A feature the Documentation marks as early access is a Beta Product under Standard Terms Section 12.7, except that Provider will give 30 days' notice before removing a Beta Product that Customer uses under an Order Form, and section 14 applies to what Customer built with it.
 
 3.3 Standard Terms Section 6.3 applies to the Cloud Service as described in the Order Form on the Order Date.
 
+3.4 **Until insurance is in place.** Until Greypillar holds technology errors and omissions insurance and cyber insurance, it does not offer, and the Agreement does not cover, work that operates physical equipment, vehicles, or premises, or work in health care or in the safety of people. Section 13.3 of the Data Processing Agreement sets the same condition for personal data.
+
 ## 4 Who answers for the work {#who-answers status=planned decides}
 
 > In plain words: There are three kinds of responsibility. The software does what it is promised to do. When Greypillar runs the work, Greypillar answers for the result within the agreed scope, and your order names the role that answers for it. Where the law reserves an act for a licensed professional, that professional signs, not Greypillar. Your decisions stay yours.
 
-4.1 There are three tiers of responsibility. Software: Greypillar stands behind what it is promised to do. Work Greypillar runs: Greypillar answers for the result within the agreed scope, through the Accountable Lead. Acts the law reserves: a licensed professional signs. The Order Form assigns each line of the Product to one of the following tiers, and Greypillar's obligations follow that tier.
+4.1 There are three tiers of responsibility. Software: Greypillar stands behind what it is promised to do. Work Greypillar runs: Greypillar answers for the result within the agreed scope, through the Accountable Lead. Acts the law reserves: a licensed professional signs. The Order Form assigns each line of the Product to one of the following tiers, and Greypillar's obligations follow that tier. A line in the GP-run tier states its Pass Criterion; a line without one is in the software tier.
 
 4.2 **Software.** Where a line is in the software tier, Greypillar's obligations are those of the Standard Terms as changed by these Greypillar Terms, and the Product will perform materially as the Documentation describes.
 
-4.3 **Work Greypillar runs.** Where a line is in the GP-run tier, Greypillar will carry the work in the written scope on the Order Form with reasonable skill and care, and answers to Customer for the result within that scope. The "Accountable Lead" is the role at Greypillar that the Order Form names for that line; it is Customer's point of contact for the result. A person at Greypillar reviews each result before it is delivered, unless the Order Form states otherwise for a named kind of result. If a result does not meet the written scope, Greypillar will correct it at no extra charge. Correction, and the remedies in section 9 and the Billing and refunds terms, are Customer's remedies for a result that does not meet the scope, without limiting section 20. These remedies are not exclusive.
+4.3 **Work Greypillar runs.** Where a line is in the GP-run tier, Greypillar will carry the work in the written scope on the Order Form with reasonable skill and care, and answers to Customer for the result within that scope. The "Accountable Lead" is the role at Greypillar that the Order Form names for that line; it is Customer's point of contact for the result. A person at Greypillar reviews each result before it is delivered, unless the Order Form states otherwise for a named kind of result. If a result does not meet the written scope, Greypillar will correct it at no extra charge.
 
 4.4 **Acts the law reserves.** Greypillar does not perform any act that Applicable Laws reserve for a licensed or registered professional, such as lodging a customs declaration as a broker, giving legal or tax advice where that is a licensed activity, auditing accounts, or certifying conformity. Where such an act is needed, a professional licensed for it, engaged by Customer or by agreement under a separate engagement, performs and signs it and is responsible for it. Greypillar may prepare material for that professional.
 
 4.5 Customer keeps every decision that is Customer's to make, its relationships with its suppliers, brokers, authorities, and customers, and responsibility for every declaration, filing, payment, and representation made in its name. Greypillar does not represent that using the Product makes Customer compliant with any law, regulation, or standard, or that it satisfies any obligation Customer owes to an authority.
 
 4.6 Each Greypillar agent that writes to a person says that it is an AI agent and says who is responsible for it. No configuration allows a Greypillar agent to claim to be a human or to deny being an AI when asked.
+
+4.7 **Pass Criterion and remedies.** The "Pass Criterion" of a GP-run line is the measure the Order Form states for it: what is measured, the tolerated rate of misses, and how results are sampled. Neither party chooses the sample by itself. If results miss the Pass Criterion in a period:
+
+- (a) Greypillar corrects the affected results, then re-performs them if correction does not meet the criterion, within the times the Order Form sets for the line's volume;
+- (b) if re-performance does not meet the criterion, Greypillar refunds the share of that period's Fees for the line that the affected results represent, less value Customer used;
+- (c) if Greypillar misses a time in (a), it refunds that period's Fees for the line, without a further claim being needed.
+
+4.8 These remedies are Customer's exclusive remedies for results that miss their Pass Criterion, except for any claim within section 20.2. A refund under this section is credited against any damages for the same results. Whether results missed the Pass Criterion is decided by the test the Order Form publishes, applied to the Product's records. If either party disputes that result, the reviewer named in the Order Form decides, and the decision binds Greypillar. Until a reviewer is named, section 21 applies.
 
 ## 5 Nothing irreversible without your yes {#your-yes status=planned decides}
 
@@ -290,7 +301,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 ## 20 Liability {#liability status=planned}
 
-> In plain words: Each side's liability is capped at the fees paid or payable in the 12 months before a claim. The cap never covers fraud, gross negligence, wilful misconduct, death or injury, or what the law says cannot be limited.
+> In plain words: Each side's liability is capped at the fees of the 12 months before the problem began, counted before any refund. Our promise to defend you if the service infringes someone's rights has a higher cap. If our software takes a step you did not approve, or spends past your ceiling, we repay what it moved or spent, within the cap. The cap never covers fraud, gross negligence, wilful misconduct, death or injury, or what the law says cannot be limited.
 
 20.1 Standard Terms Section 8 applies with the Key Terms in section 2 and with the following.
 
@@ -299,6 +310,8 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 20.3 Penalties, duties, taxes, and charges that an authority imposes on Customer are Customer's own obligations. Where Greypillar's breach caused Customer to incur them, Customer's loss is recoverable as direct damages within the General Cap Amount, and Standard Terms Section 8.2 does not exclude it.
 
 20.4 In this section "Fees" include amounts paid for Paid Credits only to the extent they were used.
+
+20.5 **A step without approval, or spending past the ceiling.** If the Product takes an Irreversible Step without the approval section 5.1 requires, or commits spending above the Spending Ceiling without the approval section 5.2 requires, Greypillar pays Customer the amount so moved, committed, or lost, up to the approval limit or Spending Ceiling then in force, within the General Cap Amount. Whether this happened is decided from the Product's records of each decision and approval, and section 4.8's reviewer decides a dispute. For sections 5 and 20.5, a step that can be undone only with the help of someone other than the parties is an Irreversible Step, and charges that Greypillar's agents cause on a provider account Customer holds are committed spending.
 
 ## 21 Disputes {#disputes status=planned}
 
