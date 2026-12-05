@@ -35,6 +35,7 @@ Each agreement incorporates Common Paper's standard terms by reference, **unmodi
 | AI addendum | /legal/ai-addendum | AI Addendum | 1.0 | https://commonpaper.com/standards/ai-addendum/1.0/ |
 | Billing and refunds | /legal/billing | None (Greypillar's own text) | — | — |
 | Acceptable use | /legal/acceptable-use | None (Greypillar's own text) | — | — |
+| Mutual NDA | /legal/mutual-nda | Mutual NDA | 1.0 | https://commonpaper.com/standards/mutual-nda/1.0 |
 
 Notes on versions:
 - Common Paper's standalone "Order Form" document is written for the Cloud Service Agreement **v2**. For v3.0 the order form is part of the CSA cover page, so `order-form.md` follows that cover page.
