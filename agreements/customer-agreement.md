@@ -17,7 +17,7 @@ record:
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
-  - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant: the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment or in health or safety. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet."}
+  - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant: the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment, no care decisions or health information, and no safety work. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet."}
   - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -85,7 +85,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 3.3 Standard Terms Section 6.3 applies to the Cloud Service as described in the Order Form on the Order Date.
 
-3.4 **Until insurance is in place.** Until Greypillar holds technology errors and omissions insurance and cyber insurance, it does not offer, and the Agreement does not cover, work that operates physical equipment, vehicles, or premises, or work in health care or in the safety of people. Section 13.3 of the Data Processing Agreement sets the same condition for personal data.
+3.4 **Until insurance is in place.** Until Greypillar holds technology errors and omissions insurance and cyber insurance, it does not offer, and the Agreement does not cover, work that operates physical equipment, vehicles, or premises, or work that makes or supports care decisions about a person, processes health information, or keeps people safe. Section 13.3 of the Data Processing Agreement sets the same condition for personal data.
 
 ## 4 Who answers for the work {#who-answers status=planned decides}
 
@@ -106,7 +106,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 4.7 **Pass Criterion and remedies.** The "Pass Criterion" of a GP-run line is the measure the Order Form states for it: what is measured, the tolerated rate of misses, and how results are sampled. Neither party chooses the sample by itself. If results miss the Pass Criterion in a period:
 
 - (a) Greypillar corrects the affected results, then re-performs them if correction does not meet the criterion, within the times the Order Form sets for the line's volume;
-- (b) if re-performance does not meet the criterion, Greypillar refunds the share of that period's Fees for the line that the affected results represent, less value Customer used;
+- (b) if re-performance does not meet the criterion, Greypillar refunds the share of that period's Fees for the line that the affected results represent;
 - (c) if Greypillar misses a time in (a), it refunds that period's Fees for the line, without a further claim being needed.
 
 4.8 These remedies are Customer's exclusive remedies for results that miss their Pass Criterion, except for any claim within section 20.2. A refund under this section is credited against any damages for the same results. Whether results missed the Pass Criterion is decided by the test the Order Form publishes, applied to the Product's records. If either party disputes that result, the reviewer named in the Order Form decides, and the decision binds Greypillar. Until a reviewer is named, section 21 applies.
