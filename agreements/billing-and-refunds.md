@@ -80,13 +80,13 @@ sources:
 
 > In plain words: Your balance is money you add. No plan includes a balance, and model calls are their own line. Money you add never expires while your agreement runs. When it ends, we send back what is unused, to the way you paid, within 30 days. If that fails, you can ask for it at any time for 24 months.
 
-7.1 No plan includes a balance. A plan's Fees pay for the plan. Model calls are a separate line: Greypillar charges nothing for calls on a model account Customer holds, and charges calls to models Greypillar runs at the provider's cost plus the fee the Order Form states.
+7.1 No plan includes a balance. A plan's Fees pay for the plan. Model calls are a separate line. Greypillar charges nothing for calls on a model account Customer holds. For calls that Greypillar's own features and agents make to models Greypillar runs, Greypillar charges the price the provider charges Greypillar plus a fee of 8%. Greypillar does not sell access to a model itself. Anthropic models run only on Customer's own account with Anthropic.
 
 7.2 "Paid Balance" is the money Customer adds by payment. Money Customer adds itself never expires while the Agreement runs. Paid Balance can be used only for Greypillar's services under the Agreement and cannot be transferred to another customer.
 
 7.3 Use is charged in this order: a promotional balance first, earliest expiry first, then Paid Balance.
 
-7.4 When the Agreement ends, for any reason, Greypillar refunds unused Paid Balance automatically, within 30 days after the end, to the payment method Customer used to add them. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. Section 9.3 of the customer agreement says the same.
+7.4 When the Agreement ends, for any reason, Greypillar refunds unused Paid Balance automatically, within 30 days after the end, to the payment method Customer used to add it. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. Section 9.3 of the customer agreement says the same.
 
 ## 8 Trials and pilots {#trials status=planned}
 
@@ -114,7 +114,7 @@ sources:
 
 > In plain words: Every case in which Greypillar pays money back, how much, and how fast. If a case is not here or in your agreement, fees for a period already started are not refunded, and you can stop at the end of that period.
 
-11.1 Greypillar refunds in each case in the table, in the currency paid and, where possible, to the payment method used, within 14 days after the refund falls due, except that section 7.4 sets when unused Paid Balance are refunded at the end of the Agreement. A refund covers the amount Greypillar received and any tax it collected on that amount that it can recover. Where Customer withheld tax from a payment under section 4.2, Customer reclaims the amount withheld from its tax authority, and Greypillar gives Customer the documents it needs to do so.
+11.1 Greypillar refunds in each case in the table, in the currency paid and, where possible, to the payment method used, within 14 days after the refund falls due, except that section 7.4 sets when unused Paid Balance is refunded at the end of the Agreement. A refund covers the amount Greypillar received and any tax it collected on that amount that it can recover. Where Customer withheld tax from a payment under section 4.2, Customer reclaims the amount withheld from its tax authority, and Greypillar gives Customer the documents it needs to do so.
 
 Table: Refunds
 

@@ -83,7 +83,7 @@ Table: Cloud Service Fees and work fees
 | Variable | Value |
 |---|---|
 | Plan Fees | [Amount] per [month / year], in [currency] |
-| Rates for use | [Model calls on a model account Customer holds: no charge from Greypillar. Models Greypillar runs: the provider's cost plus a fee of [8]%. Rates for compute, storage and capabilities, written here or in a dated rate card attached to this Order Form. A rate not written here or in that rate card does not apply] |
+| Rates for use | [Model calls on a model account Customer holds: no charge from Greypillar. Calls Greypillar's own features and agents make to models Greypillar runs: the price the provider charges Greypillar plus 8%. Anthropic models only on Customer's own account. Rates for compute, storage and capabilities, written here or in a dated rate card attached to this Order Form. A rate not written here or in that rate card does not apply] |
 | Work fees | [Per unit of Customer's work, or a monthly fee for each GP-run line] |
 | Paid Balance | [Money added at signing, if any] |
 | Pilot credit | [Pilot fee to be credited, and the pilot agreement's date. Applied in full against the first invoices for this order until used] |
