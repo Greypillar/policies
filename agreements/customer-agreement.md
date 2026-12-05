@@ -17,7 +17,7 @@ record:
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
-  - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant (founder decisions FI-4865 to FI-4869): the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment or in health or safety. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet (D62)."}
+  - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant: the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment or in health or safety. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet."}
   - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:

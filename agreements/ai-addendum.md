@@ -17,7 +17,7 @@ record:
   Governing text: English
   Standard terms: Common Paper AI Addendum, version 1.0
 changes:
-  - {version: "0.2", date: "5 December 2026", text: "Section 10: a claim that Output infringes is not a claim that the service infringes; the Product states, line by line, whether the model provider's own indemnity conditions are met (founder decision FI-4866)."}
+  - {version: "0.2", date: "5 December 2026", text: "Section 10: a claim that Output infringes is not a claim that the service infringes; the Product states, line by line, whether the model provider's own indemnity conditions are met."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper AI Addendum Standard Terms, version 1.0 (CC BY 4.0)", href: "https://commonpaper.com/standards/ai-addendum/1.0/"}
