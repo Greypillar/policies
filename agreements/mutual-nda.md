@@ -51,7 +51,7 @@ Table: Cover Page (Common Paper Mutual NDA, version 1.0)
 
 ## 3 Greypillar's changes (MNDA Modifications) {#modifications status=planned}
 
-> In plain words: We may run your information through the AI and hosting providers on our published list, only to do this work, and none of them may train on it. What you told our agent before signing is protected too. If we later sign a customer agreement, your information stays protected.
+> In plain words: We may run your information through the AI and hosting providers on our published list, only to do this work, and none of them may train on it. What you told our agent before signing is protected too. If we later sign a customer agreement, your information stays protected. The work we do before then is free.
 
 3.1 **Providers.** Greypillar may disclose Confidential Information to the hosting and AI model providers listed at /trust/subprocessors on the Effective Date, solely for the Purpose. Each is bound by confidentiality obligations no less protective of the Disclosing Party than this MNDA. None may use Confidential Information to train a model. Greypillar remains responsible for their compliance, as Standard Terms Section 2 provides for representatives.
 
@@ -61,7 +61,9 @@ Table: Cover Page (Common Paper Mutual NDA, version 1.0)
 
 3.4 **Authority.** The person who signs for the other party confirms that they are authorised to sign for it. If they are not, they agree to this MNDA for themselves as well.
 
-3.5 **How Greypillar signs.** Greypillar signs this MNDA, in the form published here and unchanged, by its signature mark, applied by its software under a written authority of its sole member. If the other party asks for any change, Greypillar's signature is withdrawn and a person at Greypillar decides.
+3.5 **No charge.** The work Greypillar does for the Purpose is free and creates no obligation to buy. Fees arise only under an order form the parties sign separately.
+
+3.6 **How Greypillar signs.** Greypillar signs this MNDA, in the form published here and unchanged, by its signature mark, applied by its software under a written authority of its sole member. If the other party asks for any change, Greypillar's signature is withdrawn and a person at Greypillar decides.
 
 # Signature
 
