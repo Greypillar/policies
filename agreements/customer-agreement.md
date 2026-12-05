@@ -62,13 +62,13 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 | Provider Covered Claims | Any action, proceeding, or claim that the Cloud Service, when used by Customer according to the terms of the Agreement, violates, misappropriates, or otherwise infringes upon anyone else's intellectual property or other proprietary rights. |
 | Customer Covered Claims | Any action, proceeding, or claim that (1) the Customer Content, when used according to the terms of the Agreement, violates, misappropriates, or otherwise infringes upon anyone else's intellectual property or other proprietary rights; or (2) results from Customer's breach or alleged breach of Section 2.1 (Restrictions on Customer) or of the Acceptable use policy. |
 | General Cap Amount | 1x the Fees paid or payable by Customer to Provider under the Agreement in the 12 month period immediately before the first event giving rise to liability, counted before any refund or credit. |
-| Supercap | The greater of 2x the General Cap Amount and US$[amount set by Greypillar before the first Order Form]. |
+| Supercap | The greater of 2x the General Cap Amount and US$500,000. |
 | Increased Claims | Provider Covered Claims (Greypillar's obligations to defend and pay for claims that the Cloud Service infringes). |
 | Uncapped Claims | Notwithstanding anything to the contrary, the following claims are not subject to the General Cap Amount: (a) death, bodily harm, or personal injury; (b) a party's fraud, gross negligence, or willful misconduct; (c) Customer's obligation to pay Fees properly due, and Greypillar's obligation to pay a refund due under the Agreement; (d) any liability that Applicable Laws do not allow to be limited. |
 | DPA | The Greypillar Data Processing Agreement at /legal/dpa, in the version current on the Order Date, applies to every Order Form and is accepted with it. |
 | AI Addendum | The Greypillar AI Addendum at /legal/ai-addendum applies to every Order Form and is accepted with it. |
 | Security Policy | Provider will use commercially reasonable efforts to secure the Cloud Service from unauthorized access, alteration, or use and other unlawful tampering, and will maintain at least the measures in Annex II of the DPA. Provider maintains no annually updated reports or certifications. Provider holds no security certification, and Annex II of the DPA says which controls are in place and which are not. |
-| Insurance Minimums | None. Greypillar sets minimums after it has two broker quotes, and promises none until then. Greypillar will not Process Customer Personal Data until its insurance is in place, as section 13.3 of the Data Processing Agreement states. |
+| Insurance Minimums | Greypillar signs no Order Form until it holds technology errors and omissions insurance with a limit of at least US$1,000,000. Greypillar will not Process Customer Personal Data until its insurance is in place, as section 13.3 of the Data Processing Agreement states. |
 | Other Changes to Standard Terms | The Greypillar Terms, sections 3 to 27 below. |
 
 # Greypillar terms
