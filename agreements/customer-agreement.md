@@ -9,7 +9,7 @@ title: Customer agreement
 summary: The standing agreement for using Greypillar and for work Greypillar runs. It is the Common Paper Cloud Service Agreement, version 3.0, with Greypillar's own terms set out as named changes on its cover page.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.3"
+  Version: "0.4"
   State: Draft
   Effective: Not set
   Updated: 5 December 2026
@@ -17,6 +17,7 @@ record:
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
+  - {version: "0.4", date: "5 December 2026", text: "The balance is money: Paid Credits are renamed Paid Balance, with the same meaning (money added never expires while the agreement runs). No plan includes a balance. Model calls are a separate line: none charged by Greypillar on a model account the customer holds; models Greypillar runs at the provider's cost plus the fee the Order Form states."}
   - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant: the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment, no care decisions or health information, and no safety work. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet."}
   - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
@@ -165,7 +166,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 8.4 Upkeep covers Greypillar's work, not the price of AI compute. Where a change of model changes the compute charge for a line, Greypillar will show the expected charge before the change, and the Spending Ceiling in section 5.2 applies.
 
-## 9 Charges, credits, and price changes {#charges status=planned}
+## 9 Charges, your balance, and price changes {#charges status=planned}
 
 > In plain words: Nothing turns into a charge by itself. Money you add yourself never expires while your agreement runs. When it ends, we send back what is unused within 30 days. If that fails, you can ask for it for 24 months. If we raise a price, you can leave without charge and get back what you prepaid for the time after you leave.
 
@@ -173,13 +174,13 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 9.2 A trial or pilot never turns into a charge by itself. A trial or pilot ends at the end of its period, and no Subscription Period starts after it, unless a person authorised by Customer accepts an Order Form for it separately. The sentence "The Subscription Period will automatically start following the Pilot Period" in the Order Form does not apply.
 
-9.3 "Paid Credits" are amounts Customer adds to its balance by payment. Money Customer adds itself never expires while the Agreement runs. When the Agreement ends, for any reason, Greypillar refunds unused Paid Credits automatically, within 30 days after the end, to the payment method Customer used to add them. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. A plan's included monthly balance ("Plan Balance") is part of the plan's Fees, not Paid Credits, and resets as the Order Form states. Promotional credits are not Paid Credits and may expire as stated when given.
+9.3 "Paid Balance" is the money Customer adds to its balance by payment. Money Customer adds itself never expires while the Agreement runs. When the Agreement ends, for any reason, Greypillar refunds unused Paid Balance automatically, within 30 days after the end, to the payment method Customer used to add them. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. No plan includes a balance. A promotional balance given free is not Paid Balance and may expire as stated when given. Model calls are a separate line: Greypillar charges nothing for calls on a model account Customer holds, and charges calls to models Greypillar runs at the provider's cost plus the fee the Order Form states.
 
-9.4 If Greypillar raises a price, Customer can leave without charge, as follows. Greypillar will give Customer at least 30 days' written notice of any increase to a Fee or rate that applies to Customer. Customer may then end the affected Order Form, or the whole Agreement, by notice given at any time before the increase takes effect, with effect on the date Customer chooses up to the date of the increase. Customer pays no termination charge and no increased Fee, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+9.4 If Greypillar raises a price, Customer can leave without charge, as follows. Greypillar will give Customer at least 30 days' written notice of any increase to a Fee or rate that applies to Customer. Customer may then end the affected Order Form, or the whole Agreement, by notice given at any time before the increase takes effect, with effect on the date Customer chooses up to the date of the increase. Customer pays no termination charge and no increased Fee, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
-9.5 If Customer ends an Order Form under Standard Terms Section 5.3 because of Greypillar's breach, Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+9.5 If Customer ends an Order Form under Standard Terms Section 5.3 because of Greypillar's breach, Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
-9.6 Standard Terms Section 4.1 is changed so that, besides the refunds in the Standard Terms, Fees are refundable as these Greypillar Terms and the Billing and refunds terms provide. Greypillar pays each refund within 14 days after it falls due, in the currency and, where possible, to the payment method used, except that section 9.3 sets when unused Paid Credits are refunded at the end of the Agreement.
+9.6 Standard Terms Section 4.1 is changed so that, besides the refunds in the Standard Terms, Fees are refundable as these Greypillar Terms and the Billing and refunds terms provide. Greypillar pays each refund within 14 days after it falls due, in the currency and, where possible, to the payment method used, except that section 9.3 sets when unused Paid Balance are refunded at the end of the Agreement.
 
 ## 10 Disputed amounts {#disputed status=planned decides}
 
@@ -221,7 +222,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 13.4 Customer may end an Order Form for convenience at any time by notice, effective at the end of the current Subscription Period. No early termination charge applies.
 
-13.5 Greypillar may end an Order Form for convenience only by 90 days' notice, effective no earlier than the end of the current Subscription Period, and must then refund prepaid Fees for any period after the end and unused Paid Credits.
+13.5 Greypillar may end an Order Form for convenience only by 90 days' notice, effective no earlier than the end of the current Subscription Period, and must then refund prepaid Fees for any period after the end and unused Paid Balance.
 
 ## 14 When the agreement ends {#ending status=planned}
 
@@ -263,7 +264,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 16.2 If a provider that the Product depends on becomes unavailable to Greypillar, Greypillar will qualify and use a replacement under section 8.
 
-16.3 If, because of that unavailability, a material part of the Product does not operate for 90 consecutive days, Customer may end the affected Order Form by notice. Greypillar then refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits. During the unavailability no renewal of the affected Order Form takes effect, and Fees for the part that does not operate stop accruing.
+16.3 If, because of that unavailability, a material part of the Product does not operate for 90 consecutive days, Customer may end the affected Order Form by notice. Greypillar then refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance. During the unavailability no renewal of the affected Order Form takes effect, and Fees for the part that does not operate stop accruing.
 
 16.4 Standard Terms Section 5.4 (30 days for a Force Majeure Event) continues to apply where it gives Customer an earlier right.
 
@@ -277,7 +278,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 17.3 Greypillar announces a material change at least 30 days before it takes effect. A new version applies to an existing Order Form only (a) from the start of the next Subscription Period after the notice period, or (b) earlier if a person authorised by Customer accepts it.
 
-17.4 If a new version is materially adverse to Customer, Customer may, before it applies, end the affected Order Forms by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+17.4 If a new version is materially adverse to Customer, Customer may, before it applies, end the affected Order Forms by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
 17.5 A change required by Applicable Laws may take effect sooner if the law requires it. Greypillar says so in the notice. Section 17.4 still applies.
 
@@ -287,7 +288,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 18.1 Unless the Order Form states another location, Greypillar stores Customer Content in Helsinki, Finland, with the Subprocessor named for storage at /trust/subprocessors. Greypillar's personnel access Customer Content only from Thailand. Greypillar announces any new place from which it would access Customer Content at least 30 days before it is used, in the same way as a new Subprocessor under section 18.2, and Customer has the same right to object and to leave.
 
-18.2 The providers that process Customer Content for Greypillar are listed at /trust/subprocessors, each with its purpose and location. The Data Processing Agreement governs how they are added: a new one is published at least 30 days before Greypillar uses it, Customer may object, and if the objection is not resolved Customer may end the affected Order Forms without charge and with a refund of prepaid Fees for the period after the end and unused Paid Credits.
+18.2 The providers that process Customer Content for Greypillar are listed at /trust/subprocessors, each with its purpose and location. The Data Processing Agreement governs how they are added: a new one is published at least 30 days before Greypillar uses it, Customer may object, and if the objection is not resolved Customer may end the affected Order Forms without charge and with a refund of prepaid Fees for the period after the end and unused Paid Balance.
 
 18.3 Where Customer connects its own AI provider account, that provider acts under Customer's own agreement with it, not as Greypillar's subprocessor, and Greypillar adds no charge to that provider's prices.
 
@@ -309,7 +310,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 20.3 Penalties, duties, taxes, and charges that an authority imposes on Customer are Customer's own obligations. Where Greypillar's breach caused Customer to incur them, Customer's loss is recoverable as direct damages within the General Cap Amount, and Standard Terms Section 8.2 does not exclude it.
 
-20.4 In this section "Fees" include amounts paid for Paid Credits only to the extent they were used.
+20.4 In this section "Fees" include amounts paid for Paid Balance only to the extent they were used.
 
 20.5 **A step without approval, or spending past the ceiling.** If the Product takes an Irreversible Step without the approval section 5.1 requires, or commits spending above the Spending Ceiling without the approval section 5.2 requires, Greypillar pays Customer the amount so moved, committed, or lost, up to the approval limit or Spending Ceiling then in force, within the General Cap Amount. Whether this happened is decided from the Product's records of each decision and approval, and section 4.8's reviewer decides a dispute. For sections 5 and 20.5, a step that can be undone only with the help of someone other than the parties is an Irreversible Step, and charges that Greypillar's agents cause on a provider account Customer holds are committed spending.
 
@@ -355,7 +356,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 24.2 Greypillar may assign the Agreement under Section 12.6 only to a successor that assumes all of Greypillar's obligations under it, including sections 6, 7, 9, 14, and 15. Greypillar may also assign the Agreement on notice to an affiliate that results from a change of its legal form or place of incorporation, on the same condition.
 
-24.3 Within 60 days after notice of an assignment by Greypillar to a party that is not its affiliate, Customer may end the Agreement by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+24.3 Within 60 days after notice of an assignment by Greypillar to a party that is not its affiliate, Customer may end the Agreement by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
 ## 25 Security testing of the service {#security-testing status=planned}
 

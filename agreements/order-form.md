@@ -9,14 +9,15 @@ title: Order form
 summary: The form that says what a customer buys under the customer agreement, at what price, who answers for it, and the limits the customer sets. It is the Order Form of the Common Paper Cloud Service Agreement cover page, version 3.0, with Greypillar's added variables.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.1"
+  Version: "0.2"
   State: Draft
   Effective: Not set
-  Updated: 14 November 2026
+  Updated: 5 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0 (Order Form)
 changes:
+  - {version: "0.2", date: "5 December 2026", text: "The balance is money: the Plan Balance row is removed, Paid Credits are renamed Paid Balance, and the rates state the model-call line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper Cloud Service Agreement cover page (Order Form), version 3.0 (CC BY 4.0)", href: "https://commonpaper.com/standards/cloud-service-agreement/3.0/cover-page-docx"}
@@ -82,10 +83,9 @@ Table: Cloud Service Fees and work fees
 | Variable | Value |
 |---|---|
 | Plan Fees | [Amount] per [month / year], in [currency] |
-| Plan Balance | [Amount included each month, and when it resets. It is not Paid Credits] |
-| Rates for use | [Rates for compute, storage, models Greypillar runs and capabilities, written here or in a dated rate card attached to this Order Form. A rate not written here or in that rate card does not apply] |
+| Rates for use | [Model calls on a model account Customer holds: no charge from Greypillar. Models Greypillar runs: the provider's cost plus a fee of [8]%. Rates for compute, storage and capabilities, written here or in a dated rate card attached to this Order Form. A rate not written here or in that rate card does not apply] |
 | Work fees | [Per unit of Customer's work, or a monthly fee for each GP-run line] |
-| Paid Credits | [Amount added at signing, if any] |
+| Paid Balance | [Money added at signing, if any] |
 | Pilot credit | [Pilot fee to be credited, and the pilot agreement's date. Applied in full against the first invoices for this order until used] |
 | Fees include taxes | ( ) No, taxes are added as the Billing and refunds terms provide. ( ) Yes |
 | Price change policy | [At renewal with 30 days' notice (default) / Fixed for the Subscription Period / Fixed for [term]]. Key Terms section 9.4 applies in every case |
