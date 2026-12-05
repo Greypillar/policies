@@ -9,14 +9,15 @@ title: Data processing agreement
 summary: How Greypillar processes personal data on a customer's behalf, who else handles it, where it goes and how it is protected. It is the Common Paper Data Processing Agreement, version 1.1, with Greypillar's own changes and annexes, including the EU and UK transfer clauses and the basis for transfers out of Thailand.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.1"
+  Version: "0.3"
   State: Draft
   Effective: Not set
-  Updated: 14 November 2026
+  Updated: 5 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Data Processing Agreement, version 1.1
 changes:
+  - {version: "0.3", date: "5 December 2026", text: "Paid Credits are renamed Paid Balance, with the same meaning (sections 4.2 and 6.4). Follows version 0.2."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper Data Processing Agreement Standard Terms, version 1.1 (CC BY 4.0)", href: "https://commonpaper.com/standards/data-processing-agreement/1.1/"}
@@ -81,7 +82,7 @@ Table: Key Terms (Common Paper DPA cover page, version 1.1)
 
 4.1 This section changes DPA Standard Terms Section 2.3.
 
-4.2 Greypillar may change the details in Annex I(B) by notice only where the change does not add a purpose, a Category of Data Subjects, a Category of Personal Data or Special Category Data, and does not lengthen the Duration of Processing. Any other change takes effect no earlier than 30 days after notice. If Customer objects within that period, Greypillar will not apply the change to Customer Personal Data, or, if it cannot provide the Service without it, Customer may end the affected Order Forms without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+4.2 Greypillar may change the details in Annex I(B) by notice only where the change does not add a purpose, a Category of Data Subjects, a Category of Personal Data or Special Category Data, and does not lengthen the Duration of Processing. Any other change takes effect no earlier than 30 days after notice. If Customer objects within that period, Greypillar will not apply the change to Customer Personal Data, or, if it cannot provide the Service without it, Customer may end the affected Order Forms without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
 4.3 Where Greypillar believes an instruction breaks Applicable Data Protection Laws, it tells Customer at once and need not follow that instruction until Customer confirms or changes it.
 
@@ -103,7 +104,7 @@ Table: Key Terms (Common Paper DPA cover page, version 1.1)
 
 6.3 Greypillar will publish any intended addition or replacement of a Subprocessor on the list at /trust/subprocessors, and notify Customer by email to its Notice Address, at least 30 days before the new Subprocessor first Processes Customer Personal Data. The notice gives the Subprocessor's identity, country of location and anticipated Processing task. Customers may also follow changes through the feed at greypillar.ai/trust.
 
-6.4 Customer may object within the 30 days, on reasonable grounds related to data protection. If it does, the parties will work in good faith to resolve the objection. If they have not resolved it before the change would take effect, Greypillar will not use the new Subprocessor for Customer Personal Data, or Customer may end the affected Order Forms by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+6.4 Customer may object within the 30 days, on reasonable grounds related to data protection. If it does, the parties will work in good faith to resolve the objection. If they have not resolved it before the change would take effect, Greypillar will not use the new Subprocessor for Customer Personal Data, or Customer may end the affected Order Forms by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
 6.5 Greypillar may stop using a Subprocessor at any time. Removal needs no notice in advance, but Greypillar updates the list.
 

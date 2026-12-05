@@ -9,13 +9,14 @@ title: Billing and refunds
 summary: How Greypillar charges, what you see before a charge, what never expires, and every case in which you get money back. It is part of the customer agreement and the pilot agreement.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.1"
+  Version: "0.2"
   State: Draft
   Effective: Not set
-  Updated: 14 November 2026
+  Updated: 5 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
 changes:
+  - {version: "0.2", date: "5 December 2026", text: "The balance is money: Paid Credits are renamed Paid Balance, with the same meaning. No plan includes a balance; the Plan Balance is removed. Model calls are a separate line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper Cloud Service Agreement Standard Terms, version 3.0, section 4 (Payment and Taxes)", href: "https://commonpaper.com/standards/cloud-service-agreement/3.0"}
@@ -75,17 +76,17 @@ sources:
 
 6.2 The Spending Ceiling and any Emergency Allowance on the Order Form limit Customer's total committed spending, as section 5.2 of the customer agreement provides.
 
-## 7 Plan balance and money you add {#balance status=planned}
+## 7 Money you add {#balance status=planned}
 
-> In plain words: Your plan's balance resets each month. Money you add yourself never expires while your agreement runs. When it ends, we send back what is unused, to the way you paid, within 30 days. If that fails, you can ask for it at any time for 24 months.
+> In plain words: Your balance is money you add. No plan includes a balance, and model calls are their own line. Money you add never expires while your agreement runs. When it ends, we send back what is unused, to the way you paid, within 30 days. If that fails, you can ask for it at any time for 24 months.
 
-7.1 A plan's included balance ("Plan Balance") resets each month, or as the Order Form states. The Plan Balance is part of the plan's Fees. It is not Paid Credits.
+7.1 No plan includes a balance. A plan's Fees pay for the plan. Model calls are a separate line. Greypillar charges nothing for calls on a model account Customer holds. For calls that Greypillar's own features and agents make to models Greypillar runs, Greypillar charges the price the provider charges Greypillar plus a fee of 8%. Greypillar does not sell access to a model itself. Anthropic models run only on Customer's own account with Anthropic.
 
-7.2 Paid Credits are amounts Customer adds by payment. Money Customer adds itself never expires while the Agreement runs. Paid Credits can be used only for Greypillar's services under the Agreement and cannot be transferred to another customer.
+7.2 "Paid Balance" is the money Customer adds by payment. Money Customer adds itself never expires while the Agreement runs. Paid Balance can be used only for Greypillar's services under the Agreement and cannot be transferred to another customer.
 
-7.3 Use is charged in this order: promotional credits first, earliest expiry first, then the Plan Balance, then Paid Credits.
+7.3 Use is charged in this order: a promotional balance first, earliest expiry first, then Paid Balance.
 
-7.4 When the Agreement ends, for any reason, Greypillar refunds unused Paid Credits automatically, within 30 days after the end, to the payment method Customer used to add them. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. Section 9.3 of the customer agreement says the same.
+7.4 When the Agreement ends, for any reason, Greypillar refunds unused Paid Balance automatically, within 30 days after the end, to the payment method Customer used to add it. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. Section 9.3 of the customer agreement says the same.
 
 ## 8 Trials and pilots {#trials status=planned}
 
@@ -113,7 +114,7 @@ sources:
 
 > In plain words: Every case in which Greypillar pays money back, how much, and how fast. If a case is not here or in your agreement, fees for a period already started are not refunded, and you can stop at the end of that period.
 
-11.1 Greypillar refunds in each case in the table, in the currency paid and, where possible, to the payment method used, within 14 days after the refund falls due, except that section 7.4 sets when unused Paid Credits are refunded at the end of the Agreement. A refund covers the amount Greypillar received and any tax it collected on that amount that it can recover. Where Customer withheld tax from a payment under section 4.2, Customer reclaims the amount withheld from its tax authority, and Greypillar gives Customer the documents it needs to do so.
+11.1 Greypillar refunds in each case in the table, in the currency paid and, where possible, to the payment method used, within 14 days after the refund falls due, except that section 7.4 sets when unused Paid Balance is refunded at the end of the Agreement. A refund covers the amount Greypillar received and any tax it collected on that amount that it can recover. Where Customer withheld tax from a payment under section 4.2, Customer reclaims the amount withheld from its tax authority, and Greypillar gives Customer the documents it needs to do so.
 
 Table: Refunds
 
@@ -121,7 +122,7 @@ Table: Refunds
 |---|---|---|
 | The pilot's stated result is not delivered by the stated date, judged against the written scope, and Customer claims within 30 days after the stated date | The pilot fee Greypillar received, as section 11.1 describes | Pilot agreement, section 7 |
 | Greypillar ends a pilot early, or Customer ends it for Greypillar's breach or insolvency | The pilot fee Greypillar received, as section 11.1 describes | Pilot agreement, section 12 |
-| A price rises and Customer leaves before it applies | Prepaid Fees for the period after the end, pro rata, and unused Paid Credits | Customer agreement, section 9.4 |
+| A price rises and Customer leaves before it applies | Prepaid Fees for the period after the end, pro rata, and unused Paid Balance | Customer agreement, section 9.4 |
 | Customer ends for Greypillar's uncured material breach | The same | Customer agreement, section 9.5 |
 | A materially adverse change to the terms, and Customer leaves before it applies | The same | Customer agreement, section 17.4 |
 | Customer objects to a new subprocessor or a wider use of its personal data, the objection is not resolved, and Customer leaves | The same | Data processing agreement, sections 4 and 6 |
@@ -129,9 +130,9 @@ Table: Refunds
 | A force majeure event stops the service for 30 days or more | Prepaid Fees for the rest of the Subscription Period | Common Paper Standard Terms, section 5.4 |
 | Greypillar cannot restore functionality it warranted | Prepaid Fees for the rest of the Subscription Period | Common Paper Standard Terms, section 6.4 |
 | An infringement claim forces Greypillar to end an order | Prepaid Fees for the rest of the Subscription Period | Common Paper Standard Terms, section 9.3 |
-| Greypillar ends an order for its own convenience | Prepaid Fees for the period after the end, and unused Paid Credits | Customer agreement, section 13.5 |
-| Greypillar assigns the agreement to a party that is not its affiliate, and Customer leaves | Prepaid Fees for the period after the end, pro rata, and unused Paid Credits | Customer agreement, section 24.3 |
-| The agreement ends for any other reason | Unused Paid Credits: automatically within 30 days after the end, or, if that refund cannot be made, on request within 24 months | Section 7.4 |
+| Greypillar ends an order for its own convenience | Prepaid Fees for the period after the end, and unused Paid Balance | Customer agreement, section 13.5 |
+| Greypillar assigns the agreement to a party that is not its affiliate, and Customer leaves | Prepaid Fees for the period after the end, pro rata, and unused Paid Balance | Customer agreement, section 24.3 |
+| The agreement ends for any other reason | Unused Paid Balance: automatically within 30 days after the end, or, if that refund cannot be made, on request within 24 months | Section 7.4 |
 
 ## 12 Disputed amounts {#disputes status=planned decides}
 
@@ -153,7 +154,7 @@ Table: Refunds
 
 > In plain words: Every invoice shows what it is for, the price rule used, and any tax, so you can check it line by line.
 
-14.1 Each invoice states the Order Form, the period, each line with its quantity and the rate applied, credits applied, taxes, and the total. Greypillar keeps the record of each charge and shows it to Customer on request.
+14.1 Each invoice states the Order Form, the period, each line with its quantity and the rate applied, the pilot credit and any credit notes applied, taxes, and the total. Greypillar keeps the record of each charge and shows it to Customer on request.
 
 ## 15 Changes to these terms {#changes status=planned}
 

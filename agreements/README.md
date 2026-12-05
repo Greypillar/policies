@@ -13,7 +13,7 @@ Two ways in, one set of shared documents.
  ─────────────────── both attach ───────────────────
  dpa.md               personal data, transfers, subprocessors (by reference to /trust/subprocessors)
  ai-addendum.md       training, contribution, agents, how far to rely on output
- billing-and-refunds.md   currency, taxes, credits, every refund case
+ billing-and-refunds.md   currency, taxes, your balance, every refund case
  ../policies/acceptable-use.md   what no one may do, including Greypillar's own agents
 ```
 
