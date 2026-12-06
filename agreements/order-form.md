@@ -9,14 +9,17 @@ title: Order form
 summary: The form that says what a customer buys under the customer agreement, at what price, who answers for it, and the limits the customer sets. It is the Order Form of the Common Paper Cloud Service Agreement cover page, version 3.0, with Greypillar's added variables.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.1"
+  Version: "0.4"
   State: Draft
   Effective: Not set
-  Updated: 14 November 2026
+  Updated: 6 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0 (Order Form)
 changes:
+  - {version: "0.4", date: "6 December 2026", text: "Help and continuation: the continuation price, whether a custodian holds the materials yet, the keep-alive option, the Neutral and the open components, for Key Terms section 28."}
+  - {version: "0.3", date: "6 December 2026", text: "Plan Fees: a plan or country pack billed yearly is ten times its monthly price, fixed for the paid year, and can be left at any time under Key Terms section 13.8."}
+  - {version: "0.2", date: "5 December 2026", text: "The balance is money: the Plan Balance row is removed, Paid Credits are renamed Paid Balance, and the rates state the model-call line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper Cloud Service Agreement cover page (Order Form), version 3.0 (CC BY 4.0)", href: "https://commonpaper.com/standards/cloud-service-agreement/3.0/cover-page-docx"}
@@ -81,14 +84,13 @@ Table: Cloud Service Fees and work fees
 
 | Variable | Value |
 |---|---|
-| Plan Fees | [Amount] per [month / year], in [currency] |
-| Plan Balance | [Amount included each month, and when it resets. It is not Paid Credits] |
-| Rates for use | [Rates for compute, storage, models Greypillar runs and capabilities, written here or in a dated rate card attached to this Order Form. A rate not written here or in that rate card does not apply] |
+| Plan Fees | [Plan], [Amount] per month, in [currency]. Or billed yearly: ten times the monthly amount, [Amount] per year. A plan or country pack billed yearly is a Yearly Plan under Key Terms sections 13.6 to 13.9: its price does not change during the year paid for, and Customer may leave it at any time with the months used charged at the monthly amount |
+| Rates for use | [Model calls on a model account Customer holds: no charge from Greypillar. Calls Greypillar's own features and agents make to models Greypillar runs: the price the provider charges Greypillar plus 8%. Anthropic models only on Customer's own account. Rates for compute, storage and capabilities, written here or in a dated rate card attached to this Order Form. A rate not written here or in that rate card does not apply] |
 | Work fees | [Per unit of Customer's work, or a monthly fee for each GP-run line] |
-| Paid Credits | [Amount added at signing, if any] |
+| Paid Balance | [Money added at signing, if any] |
 | Pilot credit | [Pilot fee to be credited, and the pilot agreement's date. Applied in full against the first invoices for this order until used] |
 | Fees include taxes | ( ) No, taxes are added as the Billing and refunds terms provide. ( ) Yes |
-| Price change policy | [At renewal with 30 days' notice (default) / Fixed for the Subscription Period / Fixed for [term]]. Key Terms section 9.4 applies in every case |
+| Price change policy | [At renewal with 30 days' notice (default) / Fixed for the Subscription Period / Fixed for [term]]. A Yearly Plan's fee is fixed for each year paid for (Key Terms section 13.7). Key Terms section 9.4 applies in every case |
 | Currency | [Currency of billing. Prices set in US dollars are billed in this currency at the same value, at the rate section 3 of the Billing and refunds terms at https://greypillar.ai/legal/billing, version [version], states] |
 
 ## 5 Invoicing and payment {#payment status=planned}
@@ -140,7 +142,7 @@ Table: Data settings
 
 ## 9 Help and continuation {#support status=planned}
 
-> In plain words: Who to ask for help and how fast a person answers, and when the continuation test runs.
+> In plain words: Who to ask for help and how fast a person answers, when the continuation test runs, and what keeps your work going if Greypillar cannot: your continuation price, whether a custodian holds your materials yet, and who decides disputes about it.
 
 Table: Technical Support and continuation
 
@@ -150,6 +152,11 @@ Table: Technical Support and continuation
 | SLA | None. No service level agreement is offered yet |
 | Continuation test | [When the first test runs, under Key Terms section 15] |
 | Help to move after the end | [Hours included under Key Terms section 14.5, and the rate for more] |
+| Continuation price | [Price to exercise the continuation licence under Key Terms section 28.4(b). It is zero after a Continuity Event and when Greypillar ends a hosted order for its own convenience] |
+| Custodian | ( ) No deposit is in force yet. Continuation rests on Customer's export, the published open components and the Releases Customer holds (default). ( ) A custodian agreement is in force from [date] |
+| Keep-alive | ( ) None (default). ( ) The custodian keeps the hosted environment running for [period], priced at cost: [amount] |
+| Neutral | ( ) None named yet; Key Terms section 21 applies (default). ( ) [Name of the independent person, and how they are paid] |
+| Open components | [The components Greypillar has published under an open licence, with each licence, under Key Terms section 28.8. The list can only grow] |
 
 ## 10 Other changes to Standard Terms {#other-changes status=planned}
 
