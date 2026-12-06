@@ -9,7 +9,7 @@ title: Order form
 summary: The form that says what a customer buys under the customer agreement, at what price, who answers for it, and the limits the customer sets. It is the Order Form of the Common Paper Cloud Service Agreement cover page, version 3.0, with Greypillar's added variables.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.3"
+  Version: "0.4"
   State: Draft
   Effective: Not set
   Updated: 6 December 2026
@@ -17,6 +17,7 @@ record:
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0 (Order Form)
 changes:
+  - {version: "0.4", date: "6 December 2026", text: "Help and continuation: the continuation price, whether a custodian holds the materials yet, the keep-alive option, the Neutral and the open components, for Key Terms section 28."}
   - {version: "0.3", date: "6 December 2026", text: "Plan Fees: a plan or country pack billed yearly is ten times its monthly price, fixed for the paid year, and can be left at any time under Key Terms section 13.8."}
   - {version: "0.2", date: "5 December 2026", text: "The balance is money: the Plan Balance row is removed, Paid Credits are renamed Paid Balance, and the rates state the model-call line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
@@ -141,7 +142,7 @@ Table: Data settings
 
 ## 9 Help and continuation {#support status=planned}
 
-> In plain words: Who to ask for help and how fast a person answers, and when the continuation test runs.
+> In plain words: Who to ask for help and how fast a person answers, when the continuation test runs, and what keeps your work going if Greypillar cannot: your continuation price, whether a custodian holds your materials yet, and who decides disputes about it.
 
 Table: Technical Support and continuation
 
@@ -151,6 +152,11 @@ Table: Technical Support and continuation
 | SLA | None. No service level agreement is offered yet |
 | Continuation test | [When the first test runs, under Key Terms section 15] |
 | Help to move after the end | [Hours included under Key Terms section 14.5, and the rate for more] |
+| Continuation price | [Price to exercise the continuation licence under Key Terms section 28.4(b). It is zero after a Continuity Event and when Greypillar ends a hosted order for its own convenience] |
+| Custodian | ( ) No deposit is in force yet. Continuation rests on Customer's export, the published open components and the Releases Customer holds (default). ( ) A custodian agreement is in force from [date] |
+| Keep-alive | ( ) None (default). ( ) The custodian keeps the hosted environment running for [period], priced at cost: [amount] |
+| Neutral | ( ) None named yet; Key Terms section 21 applies (default). ( ) [Name of the independent person, and how they are paid] |
+| Open components | [The components Greypillar has published under an open licence, with each licence, under Key Terms section 28.8. The list can only grow] |
 
 ## 10 Other changes to Standard Terms {#other-changes status=planned}
 
