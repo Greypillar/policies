@@ -9,13 +9,14 @@ title: Billing and refunds
 summary: How Greypillar charges, what you see before a charge, what never expires, and every case in which you get money back. It is part of the customer agreement and the pilot agreement.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.2"
+  Version: "0.3"
   State: Draft
   Effective: Not set
-  Updated: 5 December 2026
+  Updated: 6 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
 changes:
+  - {version: "0.3", date: "6 December 2026", text: "Yearly Plans: ten times the monthly price, fixed for the paid year; leaving early refunds the yearly fee less the months used at the monthly price; a new row in the refund table."}
   - {version: "0.2", date: "5 December 2026", text: "The balance is money: Paid Credits are renamed Paid Balance, with the same meaning. No plan includes a balance; the Plan Balance is removed. Model calls are a separate line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -100,9 +101,11 @@ sources:
 
 ## 9 Renewals and stopping {#renewals status=planned}
 
-> In plain words: Nothing renews unless you turn renewal on. If you do, a monthly plan renews each month until you stop it. Stopping takes effect at the end of the period you have paid for, with no charge for leaving. Before a longer plan renews, we remind you.
+> In plain words: Nothing renews unless you turn renewal on. If you do, a monthly plan renews each month until you stop it. Stopping takes effect at the end of the period you have paid for, with no charge for leaving. A yearly plan costs ten times the monthly price, and its price does not change during the year you paid for. You can leave it at any time: the months you used, including the month you leave in, are charged at the monthly price, and we refund the rest. For example, if you leave in the fourth month, you pay four monthly prices and we refund six. Before a longer plan renews, we remind you.
 
 9.1 Renewal and ending for convenience follow section 13 of the customer agreement. No early termination charge applies.
+
+9.2 Yearly Plans follow sections 13.6 to 13.9 of the customer agreement: the yearly Plan Fee is ten times the Monthly Fee and does not change during the Subscription Period it pays for; Customer may end a Yearly Plan at any time, and Greypillar refunds the yearly Plan Fee paid less the months up to the end, including the month in which notice is given, at the Monthly Fee; a move to a higher plan is charged pro rata, and a move to a lower plan takes effect at the next renewal.
 
 ## 10 Price changes {#price-changes status=planned}
 
@@ -130,6 +133,7 @@ Table: Refunds
 | A force majeure event stops the service for 30 days or more | Prepaid Fees for the rest of the Subscription Period | Common Paper Standard Terms, section 5.4 |
 | Greypillar cannot restore functionality it warranted | Prepaid Fees for the rest of the Subscription Period | Common Paper Standard Terms, section 6.4 |
 | An infringement claim forces Greypillar to end an order | Prepaid Fees for the rest of the Subscription Period | Common Paper Standard Terms, section 9.3 |
+| Customer ends a Yearly Plan before the end of its Subscription Period | The yearly Plan Fee paid, less each month up to the end, including the month in which notice is given, at the Monthly Fee; never less than zero | Customer agreement, section 13.8 |
 | Greypillar ends an order for its own convenience | Prepaid Fees for the period after the end, and unused Paid Balance | Customer agreement, section 13.5 |
 | Greypillar assigns the agreement to a party that is not its affiliate, and Customer leaves | Prepaid Fees for the period after the end, pro rata, and unused Paid Balance | Customer agreement, section 24.3 |
 | The agreement ends for any other reason | Unused Paid Balance: automatically within 30 days after the end, or, if that refund cannot be made, on request within 24 months | Section 7.4 |

@@ -9,14 +9,15 @@ title: Order form
 summary: The form that says what a customer buys under the customer agreement, at what price, who answers for it, and the limits the customer sets. It is the Order Form of the Common Paper Cloud Service Agreement cover page, version 3.0, with Greypillar's added variables.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.2"
+  Version: "0.3"
   State: Draft
   Effective: Not set
-  Updated: 5 December 2026
+  Updated: 6 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0 (Order Form)
 changes:
+  - {version: "0.3", date: "6 December 2026", text: "Plan Fees: a plan or country pack billed yearly is ten times its monthly price, fixed for the paid year, and can be left at any time under Key Terms section 13.8."}
   - {version: "0.2", date: "5 December 2026", text: "The balance is money: the Plan Balance row is removed, Paid Credits are renamed Paid Balance, and the rates state the model-call line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -82,13 +83,13 @@ Table: Cloud Service Fees and work fees
 
 | Variable | Value |
 |---|---|
-| Plan Fees | [Amount] per [month / year], in [currency] |
+| Plan Fees | [Plan], [Amount] per month, in [currency]. Or billed yearly: ten times the monthly amount, [Amount] per year. A plan or country pack billed yearly is a Yearly Plan under Key Terms sections 13.6 to 13.9: its price does not change during the year paid for, and Customer may leave it at any time with the months used charged at the monthly amount |
 | Rates for use | [Model calls on a model account Customer holds: no charge from Greypillar. Calls Greypillar's own features and agents make to models Greypillar runs: the price the provider charges Greypillar plus 8%. Anthropic models only on Customer's own account. Rates for compute, storage and capabilities, written here or in a dated rate card attached to this Order Form. A rate not written here or in that rate card does not apply] |
 | Work fees | [Per unit of Customer's work, or a monthly fee for each GP-run line] |
 | Paid Balance | [Money added at signing, if any] |
 | Pilot credit | [Pilot fee to be credited, and the pilot agreement's date. Applied in full against the first invoices for this order until used] |
 | Fees include taxes | ( ) No, taxes are added as the Billing and refunds terms provide. ( ) Yes |
-| Price change policy | [At renewal with 30 days' notice (default) / Fixed for the Subscription Period / Fixed for [term]]. Key Terms section 9.4 applies in every case |
+| Price change policy | [At renewal with 30 days' notice (default) / Fixed for the Subscription Period / Fixed for [term]]. A Yearly Plan's fee is fixed for each year paid for (Key Terms section 13.7). Key Terms section 9.4 applies in every case |
 | Currency | [Currency of billing. Prices set in US dollars are billed in this currency at the same value, at the rate section 3 of the Billing and refunds terms at https://greypillar.ai/legal/billing, version [version], states] |
 
 ## 5 Invoicing and payment {#payment status=planned}
