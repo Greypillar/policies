@@ -17,7 +17,7 @@ record:
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
-  - {version: "0.5", date: "6 December 2026", text: "Yearly Plans (sections 13.6 to 13.9): ten times the monthly price; the price does not change during the paid year; leave at any time, with the months used charged at the monthly price and the rest refunded; a move to a higher plan is charged pro rata, a move to a lower plan waits for renewal."}
+  - {version: "0.5", date: "6 December 2026", text: "Yearly Plans (sections 13.6 to 13.9): ten times the monthly price; the price does not change during the paid year; leave at any time, with the months used charged at the monthly price and the rest refunded; a move to a higher plan is charged pro rata, a move to a lower plan waits for renewal. Section 9.7: at each yearly review, rates for GP-run work and rates for use fall by at least half of any measured fall in Greypillar's own cost."}
   - {version: "0.4", date: "5 December 2026", text: "The balance is money: Paid Credits are renamed Paid Balance, with the same meaning (money added never expires while the agreement runs). No plan includes a balance. Model calls are a separate line: none charged by Greypillar on a model account the customer holds; calls by Greypillar's own features and agents at the price the provider charges Greypillar plus 8%."}
   - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant: the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment, no care decisions or health information, and no safety work. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet."}
   - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
@@ -169,7 +169,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 ## 9 Charges, your balance, and price changes {#charges status=planned}
 
-> In plain words: Nothing turns into a charge by itself. Money you add yourself never expires while your agreement runs. When it ends, we send back what is unused within 30 days. If that fails, you can ask for it for 24 months. If we raise a price, you can leave without charge and get back what you prepaid for the time after you leave.
+> In plain words: Nothing turns into a charge by itself. Money you add yourself never expires while your agreement runs. When it ends, we send back what is unused within 30 days. If that fails, you can ask for it for 24 months. If we raise a price, you can leave without charge and get back what you prepaid for the time after you leave. Each year, when our own cost for a kind of work falls, we lower its rate by at least half of that fall.
 
 9.1 This section changes Standard Terms Sections 4.1 and 5.1 and the Order Form's Pilot and Auto-renewal variables. The Billing and refunds terms at /legal/billing are part of the Agreement.
 
@@ -182,6 +182,8 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 9.5 If Customer ends an Order Form under Standard Terms Section 5.3 because of Greypillar's breach, Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
 9.6 Standard Terms Section 4.1 is changed so that, besides the refunds in the Standard Terms, Fees are refundable as these Greypillar Terms and the Billing and refunds terms provide. Greypillar pays each refund within 14 days after it falls due, in the currency and, where possible, to the payment method used, except that section 9.3 sets when unused Paid Balance is refunded at the end of the Agreement.
+
+9.7 **Cost falls passed on.** At each yearly review, starting on the first anniversary of the date Greypillar began measuring its cost for a kind of GP-run line, Greypillar lowers its rate for that kind of line by at least half of any measured fall over that year in its own cost per result that meets its Pass Criterion. The same applies to each rate for use, with the cost measured per unit of use. A fall in a model provider's price reaches Customer at once, because model calls are charged at the price the provider charges Greypillar. This section never requires a rate to fall when Greypillar's cost has not fallen. It does not apply to plan Fees; a change to a plan Fee at renewal follows section 9.4.
 
 ## 10 Disputed amounts {#disputed status=planned decides}
 
