@@ -9,14 +9,17 @@ title: Customer agreement
 summary: The standing agreement for using Greypillar and for work Greypillar runs. It is the Common Paper Cloud Service Agreement, version 3.0, with Greypillar's own terms set out as named changes on its cover page.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.3"
+  Version: "0.6"
   State: Draft
   Effective: Not set
-  Updated: 5 December 2026
+  Updated: 6 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
+  - {version: "0.6", date: "6 December 2026", text: "New section 28, promises that bind whoever controls Greypillar next: a perpetual continuation licence from the start, free after cessation, insolvency, a breach after a change of control, or a security flaw unfixed for 90 days; export never held back; the licence travels with the software and binds buyers and lenders; open components stay open, contributions under the Developer Certificate of Origin; Protected Terms that no change can reduce without the customer's yes. Sections 7.5, 12.2, 14.8, 17.6 and 24.2 point to it. Acceptance and Source move to sections 29 and 30."}
+  - {version: "0.5", date: "6 December 2026", text: "Yearly Plans (sections 13.6 to 13.9): ten times the monthly price; the price does not change during the paid year; leave at any time, with the months used charged at the monthly price and the rest refunded; a move to a higher plan is charged pro rata, a move to a lower plan waits for renewal. Section 9.7: at each yearly review, rates for GP-run work and rates for use fall by at least half of any measured fall in Greypillar's own cost, and Customer may see the measured cost and method on request."}
+  - {version: "0.4", date: "5 December 2026", text: "The balance is money: Paid Credits are renamed Paid Balance, with the same meaning (money added never expires while the agreement runs). No plan includes a balance. Model calls are a separate line: none charged by Greypillar on a model account the customer holds; calls by Greypillar's own features and agents at the price the provider charges Greypillar plus 8%."}
   - {version: "0.3", date: "5 December 2026", text: "Liability and the warrant: the cap is measured on gross Fees before refunds, to the first event; Greypillar's indemnity for the service has its own higher cap; GP-run lines carry a pass criterion and a remedy ladder of correction, re-performance and refund; a step past Customer's approval or Spending Ceiling is repaid within the cap; until insurance is in place, no work with physical equipment, no care decisions or health information, and no safety work. Section 3: sole traders and one-person businesses are business customers; personal use is not offered yet."}
   - {version: "0.2", date: "1 December 2026", text: "Section 6's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
@@ -151,7 +154,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 7.4 Standard Terms Section 2.1(a)(iv) applies to the Product, not to Delivered Materials. Standard Terms Section 2.1(a)(vii) does not apply. Customer may build and sell products, models, services, or businesses using what it learns or receives under the Agreement, including in competition with Greypillar, without royalty or other claim by Greypillar, except that Customer may not copy the Product itself other than as the Agreement allows, and may use Greypillar Components only as section 7.3 allows.
 
-7.5 The licence in section 7.3 does not include the Cloud Service, Greypillar's hosted infrastructure, or software Greypillar supplies for installation on Customer's own systems. Software for Customer's own systems will be licensed under a separate Software License, which is not part of this Agreement (section 27).
+7.5 The licence in section 7.3 does not include the Cloud Service, Greypillar's hosted infrastructure, or software Greypillar supplies for installation on Customer's own systems. Software for Customer's own systems will be licensed under a separate Software License, which is not part of this Agreement (section 27). This does not limit the continuation licence in section 28.4.
 
 ## 8 Upkeep is in the service price {#upkeep status=planned}
 
@@ -165,21 +168,23 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 8.4 Upkeep covers Greypillar's work, not the price of AI compute. Where a change of model changes the compute charge for a line, Greypillar will show the expected charge before the change, and the Spending Ceiling in section 5.2 applies.
 
-## 9 Charges, credits, and price changes {#charges status=planned}
+## 9 Charges, your balance, and price changes {#charges status=planned}
 
-> In plain words: Nothing turns into a charge by itself. Money you add yourself never expires while your agreement runs. When it ends, we send back what is unused within 30 days. If that fails, you can ask for it for 24 months. If we raise a price, you can leave without charge and get back what you prepaid for the time after you leave.
+> In plain words: Nothing turns into a charge by itself. Money you add yourself never expires while your agreement runs. When it ends, we send back what is unused within 30 days. If that fails, you can ask for it for 24 months. If we raise a price, you can leave without charge and get back what you prepaid for the time after you leave. Each year, when our own cost for a kind of work falls, we lower its rate by at least half of that fall. You can ask to see the figures.
 
 9.1 This section changes Standard Terms Sections 4.1 and 5.1 and the Order Form's Pilot and Auto-renewal variables. The Billing and refunds terms at /legal/billing are part of the Agreement.
 
 9.2 A trial or pilot never turns into a charge by itself. A trial or pilot ends at the end of its period, and no Subscription Period starts after it, unless a person authorised by Customer accepts an Order Form for it separately. The sentence "The Subscription Period will automatically start following the Pilot Period" in the Order Form does not apply.
 
-9.3 "Paid Credits" are amounts Customer adds to its balance by payment. Money Customer adds itself never expires while the Agreement runs. When the Agreement ends, for any reason, Greypillar refunds unused Paid Credits automatically, within 30 days after the end, to the payment method Customer used to add them. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. A plan's included monthly balance ("Plan Balance") is part of the plan's Fees, not Paid Credits, and resets as the Order Form states. Promotional credits are not Paid Credits and may expire as stated when given.
+9.3 "Paid Balance" is the money Customer adds to its balance by payment. Money Customer adds itself never expires while the Agreement runs. When the Agreement ends, for any reason, Greypillar refunds unused Paid Balance automatically, within 30 days after the end, to the payment method Customer used to add it. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. No plan includes a balance. A promotional balance given free is not Paid Balance and may expire as stated when given. Model calls are a separate line. Greypillar charges nothing for calls on a model account Customer holds. For calls that Greypillar's own features and agents make to models Greypillar runs, Greypillar charges the price the provider charges Greypillar plus a fee of 8%. Greypillar does not sell access to a model itself. Anthropic models run only on Customer's own account with Anthropic.
 
-9.4 If Greypillar raises a price, Customer can leave without charge, as follows. Greypillar will give Customer at least 30 days' written notice of any increase to a Fee or rate that applies to Customer. Customer may then end the affected Order Form, or the whole Agreement, by notice given at any time before the increase takes effect, with effect on the date Customer chooses up to the date of the increase. Customer pays no termination charge and no increased Fee, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+9.4 If Greypillar raises a price, Customer can leave without charge, as follows. Greypillar will give Customer at least 30 days' written notice of any increase to a Fee or rate that applies to Customer. Customer may then end the affected Order Form, or the whole Agreement, by notice given at any time before the increase takes effect, with effect on the date Customer chooses up to the date of the increase. Customer pays no termination charge and no increased Fee, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
-9.5 If Customer ends an Order Form under Standard Terms Section 5.3 because of Greypillar's breach, Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+9.5 If Customer ends an Order Form under Standard Terms Section 5.3 because of Greypillar's breach, Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
-9.6 Standard Terms Section 4.1 is changed so that, besides the refunds in the Standard Terms, Fees are refundable as these Greypillar Terms and the Billing and refunds terms provide. Greypillar pays each refund within 14 days after it falls due, in the currency and, where possible, to the payment method used, except that section 9.3 sets when unused Paid Credits are refunded at the end of the Agreement.
+9.6 Standard Terms Section 4.1 is changed so that, besides the refunds in the Standard Terms, Fees are refundable as these Greypillar Terms and the Billing and refunds terms provide. Greypillar pays each refund within 14 days after it falls due, in the currency and, where possible, to the payment method used, except that section 9.3 sets when unused Paid Balance is refunded at the end of the Agreement.
+
+9.7 **Cost falls passed on.** At each yearly review, starting on the first anniversary of the date Greypillar began measuring its cost for a kind of GP-run line, Greypillar lowers its rate for that kind of line by at least half of any measured fall over that year in its own cost per result that meets its Pass Criterion. The same applies to each rate for use, with the cost measured per unit of use. A fall in a model provider's price reaches Customer at once, because model calls are charged at the price the provider charges Greypillar. This section never requires a rate to fall when Greypillar's cost has not fallen. It does not apply to plan Fees; a change to a plan Fee at renewal follows section 9.4. On request, Greypillar shows Customer, for each yearly review, the measured cost per result (or per unit of use) at the start and end of the year and the method used, at the level of each kind of GP-run line. Greypillar need not disclose an individual supplier's price where that supplier's terms forbid it; the reviewer named in the Order Form under section 4.8 may then check it, and until a reviewer is named, section 21 applies.
 
 ## 10 Disputed amounts {#disputed status=planned decides}
 
@@ -207,11 +212,11 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 12.1 This section changes Standard Terms Section 2.2(b) and (c).
 
-12.2 Greypillar may suspend only the part of the Product that is involved in the breach or harm, and only for as long as needed. Greypillar gives notice with reasons before suspending, unless the harm is serious and immediate, or notice is prohibited by Applicable Laws, in which case it gives notice as soon as it can. Suspension does not stop Customer exporting its Customer Content and Delivered Materials, except where the export itself would continue the harm or break the law.
+12.2 Greypillar may suspend only the part of the Product that is involved in the breach or harm, and only for as long as needed. Greypillar gives notice with reasons before suspending, unless the harm is serious and immediate, or notice is prohibited by Applicable Laws, in which case it gives notice as soon as it can. Suspension does not stop Customer exporting its Customer Content and Delivered Materials. Section 28.5 sets the only limits on export.
 
 ## 13 Renewal and ending for convenience {#renewal status=planned}
 
-> In plain words: Nothing renews unless you turn renewal on. If you do, a monthly plan renews each month until you stop it. You can stop at any time, from the end of the period you have paid for. Before a longer plan renews, we remind you.
+> In plain words: Nothing renews unless you turn renewal on. If you do, a monthly plan renews each month until you stop it. You can stop at any time, from the end of the period you have paid for. A yearly plan costs ten times the monthly price. Its price does not change during the year you paid for. You can leave it at any time: the months you used are charged at the monthly price, and we refund the rest. Before a longer plan renews, we remind you.
 
 13.1 This section changes Standard Terms Section 5.1 and the Order Form's Auto-renewal variable.
 
@@ -219,9 +224,17 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 13.3 A Subscription Period longer than one month renews only if the Order Form says so. If it does, Greypillar will remind Customer in writing between 30 and 60 days before the end of the period, stating the renewal date and the Fees that will apply. Customer may give notice of non-renewal at any time before the renewal date.
 
-13.4 Customer may end an Order Form for convenience at any time by notice, effective at the end of the current Subscription Period. No early termination charge applies.
+13.4 Customer may end an Order Form for convenience at any time by notice, effective at the end of the current Subscription Period, except that section 13.8 applies to a Yearly Plan. No early termination charge applies.
 
-13.5 Greypillar may end an Order Form for convenience only by 90 days' notice, effective no earlier than the end of the current Subscription Period, and must then refund prepaid Fees for any period after the end and unused Paid Credits.
+13.5 Greypillar may end an Order Form for convenience only by 90 days' notice, effective no earlier than the end of the current Subscription Period, and must then refund prepaid Fees for any period after the end and unused Paid Balance.
+
+13.6 **Yearly Plans.** A "Yearly Plan" is a plan, or a country pack, that the Order Form bills for a Subscription Period of one year and for which the Order Form or Greypillar's published price list states a monthly Plan Fee (the "Monthly Fee"). The yearly Plan Fee is ten times the Monthly Fee.
+
+13.7 The yearly Plan Fee does not change during the Subscription Period it pays for. Section 9.4 applies to any increase at renewal.
+
+13.8 Customer may end a Yearly Plan at any time by notice. The end takes effect at the end of the month of the Subscription Period in which Customer gives notice, each month counted from the start date of the Subscription Period. Greypillar then charges each month up to that end, including the month in which notice is given, at the Monthly Fee, and refunds the yearly Plan Fee paid less that charge. The charge never exceeds the yearly Plan Fee paid, and the refund is never less than zero. Section 9.6 sets when the refund is paid.
+
+13.9 Customer may move a Yearly Plan to a higher plan during the Subscription Period. Greypillar then charges the difference between the two yearly Plan Fees, pro rata for the part of the Subscription Period that remains. A move to a lower plan takes effect at the next renewal.
 
 ## 14 When the agreement ends {#ending status=planned}
 
@@ -241,7 +254,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 14.7 Standard Terms Sections 5.5(c) and 5.5(d) continue to apply. Section 5.5(c) does not require Customer to return or destroy Delivered Materials or the Greypillar Components in them.
 
-14.8 **What survives.** This clause adds to Standard Terms Section 5.6. Besides the sections listed there, the following survive any end of the Agreement: sections 6, 7, 9.3 to 9.6, 10, 14, 16.3, 17.4, 18.2, 19, 20, and 21 of these Greypillar Terms, and every obligation to pay a refund that arose under the Agreement or the Billing and refunds terms.
+14.8 **What survives.** This clause adds to Standard Terms Section 5.6. Besides the sections listed there, the following survive any end of the Agreement: sections 6, 7, 9.3 to 9.6, 10, 14, 16.3, 17.4, 18.2, 19, 20, 21 and 28 of these Greypillar Terms, and every obligation to pay a refund that arose under the Agreement or the Billing and refunds terms.
 
 ## 15 The continuation test {#continuation-test status=open}
 
@@ -263,7 +276,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 16.2 If a provider that the Product depends on becomes unavailable to Greypillar, Greypillar will qualify and use a replacement under section 8.
 
-16.3 If, because of that unavailability, a material part of the Product does not operate for 90 consecutive days, Customer may end the affected Order Form by notice. Greypillar then refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits. During the unavailability no renewal of the affected Order Form takes effect, and Fees for the part that does not operate stop accruing.
+16.3 If, because of that unavailability, a material part of the Product does not operate for 90 consecutive days, Customer may end the affected Order Form by notice. Greypillar then refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance. During the unavailability no renewal of the affected Order Form takes effect, and Fees for the part that does not operate stop accruing.
 
 16.4 Standard Terms Section 5.4 (30 days for a Force Majeure Event) continues to apply where it gives Customer an earlier right.
 
@@ -277,9 +290,11 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 17.3 Greypillar announces a material change at least 30 days before it takes effect. A new version applies to an existing Order Form only (a) from the start of the next Subscription Period after the notice period, or (b) earlier if a person authorised by Customer accepts it.
 
-17.4 If a new version is materially adverse to Customer, Customer may, before it applies, end the affected Order Forms by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+17.4 If a new version is materially adverse to Customer, Customer may, before it applies, end the affected Order Forms by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
 17.5 A change required by Applicable Laws may take effect sooner if the law requires it. Greypillar says so in the notice. Section 17.4 still applies.
+
+17.6 No change under this section reduces a Protected Term for Customer without its agreement. Section 28.9 governs over this section.
 
 ## 18 Where data is kept, and who else handles it {#data-location status=planned}
 
@@ -287,7 +302,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 18.1 Unless the Order Form states another location, Greypillar stores Customer Content in Helsinki, Finland, with the Subprocessor named for storage at /trust/subprocessors. Greypillar's personnel access Customer Content only from Thailand. Greypillar announces any new place from which it would access Customer Content at least 30 days before it is used, in the same way as a new Subprocessor under section 18.2, and Customer has the same right to object and to leave.
 
-18.2 The providers that process Customer Content for Greypillar are listed at /trust/subprocessors, each with its purpose and location. The Data Processing Agreement governs how they are added: a new one is published at least 30 days before Greypillar uses it, Customer may object, and if the objection is not resolved Customer may end the affected Order Forms without charge and with a refund of prepaid Fees for the period after the end and unused Paid Credits.
+18.2 The providers that process Customer Content for Greypillar are listed at /trust/subprocessors, each with its purpose and location. The Data Processing Agreement governs how they are added: a new one is published at least 30 days before Greypillar uses it, Customer may object, and if the objection is not resolved Customer may end the affected Order Forms without charge and with a refund of prepaid Fees for the period after the end and unused Paid Balance.
 
 18.3 Where Customer connects its own AI provider account, that provider acts under Customer's own agreement with it, not as Greypillar's subprocessor, and Greypillar adds no charge to that provider's prices.
 
@@ -309,7 +324,7 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 20.3 Penalties, duties, taxes, and charges that an authority imposes on Customer are Customer's own obligations. Where Greypillar's breach caused Customer to incur them, Customer's loss is recoverable as direct damages within the General Cap Amount, and Standard Terms Section 8.2 does not exclude it.
 
-20.4 In this section "Fees" include amounts paid for Paid Credits only to the extent they were used.
+20.4 In this section "Fees" include amounts paid for Paid Balance only to the extent they were used.
 
 20.5 **A step without approval, or spending past the ceiling.** If the Product takes an Irreversible Step without the approval section 5.1 requires, or commits spending above the Spending Ceiling without the approval section 5.2 requires, Greypillar pays Customer the amount so moved, committed, or lost, up to the approval limit or Spending Ceiling then in force, within the General Cap Amount. Whether this happened is decided from the Product's records of each decision and approval, and section 4.8's reviewer decides a dispute. For sections 5 and 20.5, a step that can be undone only with the help of someone other than the parties is an Irreversible Step, and charges that Greypillar's agents cause on a provider account Customer holds are committed spending.
 
@@ -353,9 +368,9 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 24.1 This section adds to Standard Terms Section 12.6.
 
-24.2 Greypillar may assign the Agreement under Section 12.6 only to a successor that assumes all of Greypillar's obligations under it, including sections 6, 7, 9, 14, and 15. Greypillar may also assign the Agreement on notice to an affiliate that results from a change of its legal form or place of incorporation, on the same condition.
+24.2 Greypillar may assign the Agreement under Section 12.6 only to a successor that assumes all of Greypillar's obligations under it, including sections 6, 7, 9, 14, 15 and 28, and that has signed section 28 as a party. Greypillar may also assign the Agreement on notice to an affiliate that results from a change of its legal form or place of incorporation, on the same condition.
 
-24.3 Within 60 days after notice of an assignment by Greypillar to a party that is not its affiliate, Customer may end the Agreement by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Credits.
+24.3 Within 60 days after notice of an assignment by Greypillar to a party that is not its affiliate, Customer may end the Agreement by notice without charge, and Greypillar refunds prepaid Fees for the period after the end, pro rata, and unused Paid Balance.
 
 ## 25 Security testing of the service {#security-testing status=planned}
 
@@ -375,13 +390,35 @@ Table: Key Terms (Common Paper Cloud Service Agreement cover page, version 3.0)
 
 27.1 The following are not part of the Agreement unless a separate document is signed: (a) a Software License for running Greypillar on Customer's own systems or offline, which Greypillar intends to offer as an evergreen licence with perpetual fallback; (b) a service level agreement with service credits; (c) an enterprise security addendum; (d) partner, referral, or reseller terms; (e) marketplace maker terms.
 
+## 28 Promises that bind whoever controls Greypillar next {#continuity status=planned decides}
+
+> In plain words: Whoever owns or controls Greypillar later must keep these promises. From the start you hold a permanent licence to keep running what you paid for, yourself or through any maintainer you choose. If Greypillar stops, becomes insolvent, breaks these promises after a change of owner, or leaves a serious security flaw unfixed for 90 days, that licence costs you nothing. Your export is never held back. Open parts stay open. Nobody can weaken these promises for you without your yes.
+
+28.1 This section adds to Standard Terms Sections 5 and 12.6 and to sections 7, 12, 14, 17 and 24 of these Greypillar Terms. Where they conflict, this section governs.
+
+28.2 **Words.** "Release" means a version of Greypillar's software that Greypillar delivered to Customer or that ran Customer's installation. "Continuation Materials" means what Customer's continuation manifest lists as needed to restore useful operation of Customer's own installation without Greypillar; they never include the system Greypillar uses to run many customers' installations together. "Change of Control" means a transfer of more than half of the voting or economic interests in Greypillar; a transfer or exclusive licence of Greypillar's software, or of substantially all of its assets, by sale, merger, division or otherwise; or a secured party taking control of any of them. "Neutral" means the independent person named in the Order Form who decides the questions this section gives it; until a Neutral is named, section 21 applies to those questions. "Fixed" means corrected on the Release Customer uses, at no charge, without Customer having to buy anything else.
+
+28.3 **Continuity Events.** Each of the following is a "Continuity Event": (a) **cessation**: Greypillar stops offering the Product to customers of Customer's kind, or the Product is unavailable to Customer for 30 days in a row from a cause within Greypillar's control, in either case without 12 months' notice; ending one Order Form under section 13.5 is not cessation; (b) **insolvency**: an insolvency or winding-up proceeding concerning Greypillar has begun, and the Agreement is rejected or disclaimed in it, or an obligation of Greypillar under this section stays unperformed for 30 days; (c) **breach after a Change of Control**: after a Change of Control, a material breach of sections 28.4 to 28.8, of section 9.4, or of section 5 of the AI Addendum (contributions to training only under a Contribution Grant), not cured within 30 days after notice; (d) **no security fix**: an exploited or high-severity security flaw in a Release Customer uses is not Fixed within 90 days after its entry in Greypillar's defect record. A Continuity Event found for one customer on a Release is found for every customer on that Release.
+
+28.4 **Customer's right to continue.** (a) From the Order Date, Greypillar grants Customer a non-exclusive, perpetual and irrevocable licence to use, modify and maintain each Release that Customer has paid for, and its Continuation Materials, itself or through any maintainer it appoints, including a competitor of Greypillar, for the own operations of Customer and its Affiliates. Customer may not sell or redistribute the Releases or the Continuation Materials, or rebuild them as a product for others. Customer keeps them confidential, but may share them with other holders of this licence and with a maintainer they have in common. Sections 7.5 and 27.1(a) do not limit this licence. (b) Customer may exercise the licence on paying the continuation price stated in the Order Form. (c) Customer may exercise it without charge after a Continuity Event. This does not apply where Applicable Laws bar Greypillar from supplying Customer, or where the Neutral finds Customer in a material breach that Customer has not cured; a charge Customer disputes in good faith under section 10 is not such a breach. (d) Cessation is shown by Greypillar's own notice or by the Neutral's finding; insolvency by the court papers and, for an unperformed obligation, by the Neutral's finding; a breach after a Change of Control, and a missing security fix, by the Neutral's finding. Customer's own statement is not enough. (e) If Customer runs the software on its own systems, Customer holds the Continuation Materials from delivery. If Greypillar hosts Customer's installation, then from the date the Order Form states that a custodian agreement is in force, an independent custodian holds the Continuation Materials for Customer: Customer is an irrevocable beneficiary, the custodian releases them on the evidence in (d) without Greypillar's cooperation, and they are not returned to Greypillar while any beneficiary remains. Until that date the Order Form states that no deposit is in force, and Customer's continuation rests on its export, the published open components and the Releases it holds. (f) Where the Order Form includes it, as an option priced at cost, the custodian keeps Customer's hosted environment running from the first day hosting stops or goes unpaid, for the period the Order Form states. (g) If Greypillar ends Customer's hosted Order Form for its own convenience under section 13.5, the price in (b) becomes zero, and Greypillar hands Customer the Continuation Materials of its installation directly, without a custodian release. (h) Released materials are supplied as they are. Customer's claims for the Continuity Event itself stay within section 20.
+
+28.5 **Customer's export is never a lever.** While Greypillar holds Customer Content, Customer's records and the Delivered Materials, and for 90 days after any end of the Agreement, Greypillar does not deny, delay, slow or charge for their export: not during a restriction, a suspension, a dispute or a hold, and not because an amount is unpaid. The export is complete, in a documented open format with its schema, and can be restored offline with Greypillar's published reader. The list of what cannot be exported is fixed on the Order Date and can only become shorter. A hold or a policy may limit deletion or further processing; it never limits export to Customer. Where Applicable Laws or an order binding on Greypillar forbid one transfer, Greypillar tells Customer which, unless that too is forbidden, exports everything else, keeps the rest safe, and Customer chooses another lawful route.
+
+28.6 **These rights travel with the software.** (a) Customer's licence under section 28.4 is a present, written licence, recorded with the Order Form and signed for Greypillar. (b) Greypillar holds, by written assignment from each person who contributed to its software, whatever rights exist in that software, and keeps a record of how each Release was made. (c) Greypillar will not transfer or exclusively license its software, by sale, merger, division or otherwise, to anyone who has not first signed this section as a party. (d) Greypillar records a notice of this section against any registration of its software. (e) Customer does not consent to any sale of the software free of Customer's licence. Greypillar tells Customer of any proposed sale of that kind, and of any Change of Control, within 15 days.
+
+28.7 **Lenders.** Greypillar grants no security interest to secure borrowed money over its software, the continuation deposit or the ownership interests in Greypillar, unless the lender has agreed in writing, for Customer's benefit, that it takes subject to sections 28.4 to 28.6 and that a buyer on enforcement must sign them. Ordinary bank, payment-processor, card and trade terms are not such a security interest.
+
+28.8 **Open components stay open.** (a) The components Greypillar has published under an open licence are listed in the Order Form; the list can only grow. Every later version of a listed component that Greypillar publishes is under that licence or a more permissive one. Greypillar does not replace a listed component with a closed one that passes the same published conformance tests. (b) Greypillar accepts outside contributions to those components only under the Developer Certificate of Origin, on the same licence as the component (inbound equals outbound), and never on terms that give it a right to relicense them.
+
+28.9 **Protected Terms.** The "Protected Terms" are: this section 28; section 9.4; section 5 of the AI Addendum (contributions to training only under a Contribution Grant); any term of the Agreement under which Customer holds its own root keys or moves between placements without charge; and sections 10, 11 and 12. (a) No change that reduces a Protected Term applies to Customer without the agreement of a person authorised by Customer, including at renewal. This governs over section 17. (b) The Protected Terms bind Greypillar's successors and assigns, and every person who must sign under section 28.6(c). (c) They survive any end of the Agreement for the Releases Customer holds. (d) Customer may enforce them, and so may the custodian for the terms it carries.
+
 # Signature
 
-## 28 Acceptance {#acceptance status=planned}
+## 29 Acceptance {#acceptance status=planned}
 
 > In plain words: Both sides sign, or accept electronically. Nothing binds Greypillar until a person with authority at Greypillar accepts.
 
-28.1 Provider and Customer have not changed the Standard Terms except for the details in these Key Terms. By signing or electronically accepting this Cover Page, each party agrees to enter into the Framework Terms.
+29.1 Provider and Customer have not changed the Standard Terms except for the details in these Key Terms. By signing or electronically accepting this Cover Page, each party agrees to enter into the Framework Terms.
 
 Table: Signature block
 
@@ -394,10 +431,10 @@ Table: Signature block
 | Notice Address | {claim:channel.email} | [email and postal address] |
 | Date | | |
 
-## 29 Source and licence {#licence status=live}
+## 30 Source and licence {#licence status=live}
 
 > In plain words: The standard terms are Common Paper's, free to use under CC BY 4.0. Common Paper has not reviewed or endorsed this agreement.
 
-29.1 The Standard Terms are the Common Paper Cloud Service Agreement Standard Terms Version 3.0, © Common Paper, Inc., available at https://commonpaper.com/standards/cloud-service-agreement/3.0 and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). They are incorporated by reference without modification. This cover page is adapted from the Common Paper Cloud Service Agreement cover page, version 3.0. Greypillar changed it by filling in its variables and adding the Greypillar Terms. Common Paper is not a party to this Agreement and has not reviewed or endorsed it.
+30.1 The Standard Terms are the Common Paper Cloud Service Agreement Standard Terms Version 3.0, © Common Paper, Inc., available at https://commonpaper.com/standards/cloud-service-agreement/3.0 and licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). They are incorporated by reference without modification. This cover page is adapted from the Common Paper Cloud Service Agreement cover page, version 3.0. Greypillar changed it by filling in its variables and adding the Greypillar Terms. Common Paper is not a party to this Agreement and has not reviewed or endorsed it.
 
 Common Paper Cloud Service Agreement (Version 3.0) free to use under CC BY 4.0.
