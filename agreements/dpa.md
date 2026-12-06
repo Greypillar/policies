@@ -18,6 +18,7 @@ record:
   Standard terms: Common Paper Data Processing Agreement, version 1.1
 changes:
   - {version: "0.3", date: "5 December 2026", text: "Paid Credits are renamed Paid Balance, with the same meaning (sections 4.2 and 6.4). Follows version 0.2."}
+  - {version: "0.2", date: "3 December 2026", text: "12.6 (Thailand): the forms of clauses the PDPC recognises, with no filing, the content its notification requires, flow-down to the Subprocessors in Annex III and the recorded reliance on their own clauses. Annex II: handle substitution before model calls."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
   - {n: 1, text: "Common Paper Data Processing Agreement Standard Terms, version 1.1 (CC BY 4.0)", href: "https://commonpaper.com/standards/data-processing-agreement/1.1/"}
@@ -172,7 +173,13 @@ Table: Key Terms (Common Paper DPA cover page, version 1.1)
 
 12.5 **Switzerland.** DPA Standard Terms Section 3.4 applies. Where Swiss law applies to a transfer, the Swiss Federal Data Protection and Information Commissioner is a competent supervisory authority, the term "member state" in Clause 18(c) of the EEA SCCs does not exclude data subjects in Switzerland from bringing claims where they habitually reside, and the EEA SCCs protect personal data of legal entities only to the extent Swiss law requires.
 
-12.6 **Thailand.** Where the PDPA applies to the transfer of Customer Personal Data out of Thailand, and no adequacy decision of the Personal Data Protection Committee ("PDPC") covers the destination, the parties rely on appropriate safeguards under PDPA section 29 in the form of standard contractual clauses. The parties adopt the EEA SCCs, Module Two or Three as in section 12.3, for that purpose, read with "GDPR" meaning the PDPA, "supervisory authority" meaning the PDPC, and "Member State" meaning Thailand where the clause concerns the rights of data subjects in Thailand. If the PDPC requires a different form of clauses, additional content, or a filing for such a transfer, the parties will sign that form, add that content or make that filing, and Greypillar will bear its own costs of doing so. Open: confirmation at source of the forms of clauses the PDPC's notification of 25 December 2023 recognises, and whether a filing is required.
+12.6 **Thailand.** Where the PDPA applies to a transfer of Customer Personal Data to a recipient located outside Thailand, and no adequacy decision of the Personal Data Protection Committee ("PDPC") covers the destination, the parties rely on appropriate safeguards under PDPA section 29 in the form of standard contractual clauses that the PDPC recognises.
+
+- (a) The parties adopt the EEA SCCs, Module Two (or Three where Customer is a processor), as in section 12.3, read with "GDPR" meaning the PDPA, "supervisory authority" meaning the PDPC and "Member State" meaning Thailand, adapted as the PDPC's notification on transfers under section 29 permits.
+- (b) These clauses carry the content that notification requires: the parties, the purposes and categories in Annex I(B), the processor's duties under section 40, notice of a personal data breach to Customer without undue delay and in any case within 72 hours, and return or deletion at the end.
+- (c) Greypillar flows the same duties down to each Subprocessor in Annex III. Where a Subprocessor's own terms incorporate the EEA SCCs, Greypillar relies on them for the onward transfer and records that reliance.
+- (d) If the PDPC requires a different form, more content or a filing, the parties will sign, add or file it, and Greypillar bears its own costs.
+- (e) Where a person acting for Greypillar processes in Thailand, this clause still applies to any onward transfer out of Thailand.
 
 12.7 **Other countries.** Where other Applicable Data Protection Laws require a transfer mechanism, the parties will agree the mechanism those laws accept, on terms no less protective than this DPA.
 
@@ -255,6 +262,7 @@ Table: Technical and organisational measures
 | Least access for agents | Agents get the least access their task needs. Agents that read Customer Content work from a read-only copy of the one record they are preparing | Designed, not built |
 | Secrets | Secrets are never stored in code repositories. They are held in a secrets manager on Greypillar's own server and injected at start. Model calls do not carry Customer's credentials | Not in code repositories: in place. The secrets manager: not confirmed |
 | AI model calls | Model requests go through a router restricted to named providers that keep no data after processing and do not train on inputs, or through Customer's own provider account. OpenRouter states one exception: content flagged as possible child sexual abuse material may be kept for review. OpenRouter also screens content in flight | Designed, not built. The providers are named before any use, at /trust/subprocessors or in the Order Form |
+| Handle substitution | Before a request leaves for a model, the personal data in it is replaced by handles. The handles are restored only inside Greypillar's processing for Customer. A model call that carries personal data with no transfer route for every leg is refused | Designed, not built. A precondition under 18.2 for any Processing that sends personal data to a model |
 | Availability and recovery | Backups and a tested restore procedure | Not yet. No backup exists today |
 | Testing of measures | Automated checks on every change to the website code. A self-assessment against the Cloud Security Alliance questionnaire, labelled self-assessed. No penetration test or independent audit yet | Checks in place. Self-assessment published in draft |
 | Events logging | Hosting and network logs kept by the providers for their standard periods | In place |
