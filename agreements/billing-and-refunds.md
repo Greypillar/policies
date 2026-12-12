@@ -9,13 +9,14 @@ title: Billing and refunds
 summary: How Greypillar charges, what you see before a charge, what never expires, and every case in which you get money back. It is part of the customer agreement and the pilot agreement.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.3"
+  Version: "0.4"
   State: Draft
   Effective: Not set
-  Updated: 6 December 2026
+  Updated: 12 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
 changes:
+  - {version: "0.4", date: "12 December 2026", text: "Unused Paid Balance at the end of the agreement is refunded on request, not automatically: Greypillar tells the customer the amount and how to ask, and pays within 14 days after the request, with no time limit on asking. Same wording as customer agreement section 9.3."}
   - {version: "0.3", date: "6 December 2026", text: "Yearly Plans: ten times the monthly price, fixed for the paid year; leaving early refunds the yearly fee less the months used at the monthly price; a new row in the refund table."}
   - {version: "0.2", date: "5 December 2026", text: "The balance is money: Paid Credits are renamed Paid Balance, with the same meaning. No plan includes a balance; the Plan Balance is removed. Model calls are a separate line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
@@ -79,7 +80,7 @@ sources:
 
 ## 7 Money you add {#balance status=planned}
 
-> In plain words: Your balance is money you add. No plan includes a balance, and model calls are their own line. Money you add never expires while your agreement runs. When it ends, we send back what is unused, to the way you paid, within 30 days. If that fails, you can ask for it at any time for 24 months.
+> In plain words: Your balance is money you add. No plan includes a balance, and model calls are their own line. Money you add never expires while your agreement runs. When it ends, we refund what is left on request: we tell you the amount and how to ask, and we pay within 14 days after you ask.
 
 7.1 No plan includes a balance. A plan's Fees pay for the plan. Model calls are a separate line. Greypillar charges nothing for calls on a model account Customer holds. For calls that Greypillar's own features and agents make to models Greypillar runs, Greypillar charges the price the provider charges Greypillar plus a fee of 8%. Greypillar does not sell access to a model itself. Anthropic models run only on Customer's own account with Anthropic.
 
@@ -87,7 +88,7 @@ sources:
 
 7.3 Use is charged in this order: a promotional balance first, earliest expiry first, then Paid Balance.
 
-7.4 When the Agreement ends, for any reason, Greypillar refunds unused Paid Balance automatically, within 30 days after the end, to the payment method Customer used to add it. If that refund cannot be made, Greypillar tells Customer, and Customer may ask for it, to a payment method or account it names, at any time within 24 months after the end. Greypillar then pays it within 14 days after the request. Section 9.3 of the customer agreement says the same.
+7.4 When the Agreement ends, for any reason, Greypillar refunds unused Paid Balance on request. At the end, Greypillar tells Customer in writing the amount and how to ask for it. Customer may ask at any time, naming the payment method or account to be paid. Greypillar pays within 14 days after the request, in the currency paid. Section 9.3 of the customer agreement says the same.
 
 ## 8 Trials and pilots {#trials status=planned}
 
@@ -136,7 +137,7 @@ Table: Refunds
 | Customer ends a Yearly Plan before the end of its Subscription Period | The yearly Plan Fee paid, less each month up to the end, including the month in which notice is given, at the Monthly Fee; never less than zero | Customer agreement, section 13.8 |
 | Greypillar ends an order for its own convenience | Prepaid Fees for the period after the end, and unused Paid Balance | Customer agreement, section 13.5 |
 | Greypillar assigns the agreement to a party that is not its affiliate, and Customer leaves | Prepaid Fees for the period after the end, pro rata, and unused Paid Balance | Customer agreement, section 24.3 |
-| The agreement ends for any other reason | Unused Paid Balance: automatically within 30 days after the end, or, if that refund cannot be made, on request within 24 months | Section 7.4 |
+| The agreement ends for any other reason | Unused Paid Balance, on request, within 14 days after the request | Section 7.4 |
 
 ## 12 Disputed amounts {#disputes status=planned decides}
 
