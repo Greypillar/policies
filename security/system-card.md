@@ -8,13 +8,14 @@ title: System card for Greypillar's agents
 summary: What the agents planned for the first step may and may not do, how they are routed, what is known to go wrong, and what has and has not been tested.
 banner: "{claim:status.public_service} No agent handles a visitor's words today. This card describes the design for step 1. Nothing here has been evaluated."
 record:
-  Version: "1.2"
+  Version: "1.3"
   State: Draft
   Effective: Not set
-  Updated: 15 November 2026
+  Updated: 12 December 2026
   Reviewed: Written by Greypillar. Not independently assessed.
   Governing text: English
 changes:
+  - {version: "1.3", date: "12 December 2026", text: "Section 5.7: the sentence about a reply-time goal is removed, because no reply time is promised."}
   - {version: "1.2", date: "15 November 2026", text: "The gate rule is cited at /system (the docs are closed in public until the patent answer)."}
   - {version: "1.1", date: "15 November 2026", text: "Website analytics do not run for visitors in Europe (4.7)."}
   - {version: "1.0", date: "14 November 2026", text: "First published draft."}
@@ -89,7 +90,7 @@ Table: What the agents may and may not do
 5.4 **Thai and other languages.** Output quality outside English has not been tested.
 5.5 **About Greypillar.** An agent may describe what Greypillar offers wrongly. Claims on the website come from a registry with expiry dates, but an agent's own sentence is not checked against it automatically.
 5.6 **Sensitive content.** A visitor may send personal or confidential material. The agents are not designed to recognise it. The retention and deletion rule applies to everything sent.
-5.7 **Outage.** If the model route fails, a person writes the reply without a draft. {claim:channel.reply_time} That reply time is a goal of the design, not a record of anything.
+5.7 **Outage.** If the model route fails, a person writes the reply without a draft. {claim:channel.reply_time}
 5.8 **Provider behaviour.** A model provider can change what it does, retain data against its stated terms or be compromised. Greypillar would learn of it from the provider. No contract exists yet.
 5.9 **No guarantee of consistency.** The same words may produce different briefs.
 
