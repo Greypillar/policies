@@ -8,13 +8,14 @@ title: Control maps for AI
 summary: Where Greypillar stands against the NIST AI Risk Management Framework, the OWASP Top 10 for LLM applications and the ISO/IEC 42001 control list. A self-alignment, not an audit.
 banner: "{claim:status.public_service} Nobody has assessed this. Neither NIST nor OWASP certifies anyone."
 record:
-  Version: "1.1"
+  Version: "1.2"
   State: Draft
   Effective: Not set
-  Updated: 15 November 2026
+  Updated: 12 December 2026
   Reviewed: Written by Greypillar. Not independently assessed.
   Governing text: English
 changes:
+  - {version: "1.2", date: "12 December 2026", text: "MAP 3.5: \"within one working day\" is removed, because no reply time is promised."}
   - {version: "1.1", date: "15 November 2026", text: "The gate rule is cited at /system (the docs are closed in public until the patent answer)."}
   - {version: "1.0", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -83,7 +84,7 @@ Table: NIST AI RMF 1.0, MAP
 | MAP 3.2 Costs and harms examined | Not written as an assessment. | None | Not yet |
 | MAP 3.3 Scope of use specified | Step 1 is bounded in a draft of the system card. | [System card](/trust/system-card) | Designed |
 | MAP 3.4 Operator proficiency and training | No operator training. | None | Not yet |
-| MAP 3.5 Human oversight processes defined | A person checks the brief and replies within one working day. Designed. | {claim:channel.reply_time} | Designed |
+| MAP 3.5 Human oversight processes defined | A person checks the brief and replies. Designed. | {claim:channel.reply_time} | Designed |
 | MAP 4.1 Risks of components and third-party software mapped | Providers listed. Their risks not assessed. | [Subprocessors](/trust/subprocessors) | Not yet |
 | MAP 4.2 Internal controls for those components | Website dependencies are updated by weekly pull requests. Nothing for the AI components. | Dependabot configuration (private repository) | Not yet |
 | MAP 5.1 Likelihood and size of impacts identified | No impact assessment. | None | Not yet |
