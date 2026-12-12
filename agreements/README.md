@@ -64,7 +64,7 @@ Greypillar's own text in this repository is licensed under CC BY 4.0 as the repo
 - Pilot of 30 days, fee credited in full; if the stated result is not delivered by the stated date, judged against the written scope, Greypillar refunds the fee it received plus any tax it collected and can recover, if the customer claims within 30 days after the stated date; a customer that had to withhold tax reclaims that part from its tax authority, with Greypillar's documents
 - Disputed charges and refusals reviewed by an independent reviewer both sides agree, paid by Greypillar
 - No trial auto-charge
-- Money the customer adds itself never expires while the agreement runs; when it ends, the unused amount is refunded automatically within 30 days, and if that cannot be done the customer can ask for it for 24 months
+- Money the customer adds itself never expires while the agreement runs; when it ends, the unused amount is refunded on request, within 14 days after the customer asks (D71)
 - Any price increase lets the customer leave without charge
 - Renewals off unless the customer turns them on
 - Lapse ends future supply only, and the customer keeps what was delivered
