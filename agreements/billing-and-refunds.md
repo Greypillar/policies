@@ -16,7 +16,7 @@ record:
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
 changes:
-  - {version: "0.4", date: "12 December 2026", text: "Unused Paid Balance at the end of the agreement is refunded on request, not automatically: Greypillar tells the customer the amount and how to ask, and pays within 14 days after the request, with no time limit on asking (founder decision D71, FI-5034). Same wording as customer agreement section 9.3."}
+  - {version: "0.4", date: "12 December 2026", text: "Unused Paid Balance at the end of the agreement is refunded on request, not automatically: Greypillar tells the customer the amount and how to ask, and pays within 14 days after the request, with no time limit on asking. Same wording as customer agreement section 9.3."}
   - {version: "0.3", date: "6 December 2026", text: "Yearly Plans: ten times the monthly price, fixed for the paid year; leaving early refunds the yearly fee less the months used at the monthly price; a new row in the refund table."}
   - {version: "0.2", date: "5 December 2026", text: "The balance is money: Paid Credits are renamed Paid Balance, with the same meaning. No plan includes a balance; the Plan Balance is removed. Model calls are a separate line."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
