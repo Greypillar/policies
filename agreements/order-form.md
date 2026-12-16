@@ -9,14 +9,15 @@ title: Order form
 summary: The form that says what a customer buys under the customer agreement, at what price, who answers for it, and the limits the customer sets. It is the Order Form of the Common Paper Cloud Service Agreement cover page, version 3.0, with Greypillar's added variables.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.4"
+  Version: "0.5"
   State: Draft
   Effective: Not set
-  Updated: 6 December 2026
+  Updated: 12 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0 (Order Form)
 changes:
+  - {version: "0.5", date: "12 December 2026", text: "Technical Support default: a person replies to each support request within one Working Day; Greypillar's agent may draft a reply, and a person always approves and sends it; a worked example; an order may set its own working days."}
   - {version: "0.4", date: "6 December 2026", text: "Help and continuation: the continuation price, whether a custodian holds the materials yet, the keep-alive option, the Neutral and the open components, for Key Terms section 28."}
   - {version: "0.3", date: "6 December 2026", text: "Plan Fees: a plan or country pack billed yearly is ten times its monthly price, fixed for the paid year, and can be left at any time under Key Terms section 13.8."}
   - {version: "0.2", date: "5 December 2026", text: "The balance is money: the Plan Balance row is removed, Paid Credits are renamed Paid Balance, and the rates state the model-call line."}
@@ -148,7 +149,7 @@ Table: Technical Support and continuation
 
 | Variable | Value |
 |---|---|
-| Technical Support | [What help is included, how to ask, and the reply time a person meets. Default: by email to the Notice Address, and a person replies within one Working Day, as Key Terms section 1.6 defines it] |
+| Technical Support | [What help is included, how to ask, and the reply time a person meets. Default: Customer asks by email to the Notice Address. A person replies to each support request within one Working Day of receiving it, as Key Terms section 1.6 defines it. Greypillar's agent may draft a reply, and a person always approves and sends it. For example, a request received at 15:00 on a Tuesday is answered by 15:00 on Wednesday. An order may set its own working days here] |
 | SLA | None. No service level agreement is offered yet |
 | Continuation test | [When the first test runs, under Key Terms section 15] |
 | Help to move after the end | [Hours included under Key Terms section 14.5, and the rate for more] |

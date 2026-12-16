@@ -9,7 +9,7 @@ title: Customer agreement
 summary: The standing agreement for using Greypillar and for work Greypillar runs. It is the Common Paper Cloud Service Agreement, version 3.0, with Greypillar's own terms set out as named changes on its cover page.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.7"
+  Version: "0.8"
   State: Draft
   Effective: Not set
   Updated: 12 December 2026
@@ -17,6 +17,7 @@ record:
   Governing text: English
   Standard terms: Common Paper Cloud Service Agreement, version 3.0
 changes:
+  - {version: "0.8", date: "12 December 2026", text: "Section 1.6: a Working Day is Monday to Friday in Indochina Time, other than the holidays listed for the year at /legal/working-days, unless the Order Form sets other working days."}
   - {version: "0.7", date: "12 December 2026", text: "Section 9.3: unused Paid Balance at the end of the agreement is refunded on request, not automatically: Greypillar tells the customer the amount and how to ask, and pays within 14 days after the request, with no time limit on asking. Same wording as section 7.4 of the Billing and refunds terms."}
   - {version: "0.6", date: "6 December 2026", text: "New section 28, promises that bind whoever controls Greypillar next: a perpetual continuation licence from the start, free after cessation, insolvency, a breach after a change of control, or a security flaw unfixed for 90 days; export never held back; the licence travels with the software and binds buyers and lenders; open components stay open, contributions under the Developer Certificate of Origin; Protected Terms that no change can reduce without the customer's yes. Sections 7.5, 12.2, 14.8, 17.6 and 24.2 point to it. Acceptance and Source move to sections 29 and 30."}
   - {version: "0.5", date: "6 December 2026", text: "Yearly Plans (sections 13.6 to 13.9): ten times the monthly price; the price does not change during the paid year; leave at any time, with the months used charged at the monthly price and the rest refunded; a move to a higher plan is charged pro rata, a move to a lower plan waits for renewal. Section 9.7: at each yearly review, rates for GP-run work and rates for use fall by at least half of any measured fall in Greypillar's own cost, and Customer may see the measured cost and method on request."}
@@ -50,7 +51,7 @@ sources:
 
 1.5 If a translation differs from the English text, the English text governs.
 
-1.6 "Working Day" means a day other than a weekend or a public holiday in Thailand.
+1.6 "Working Day" means a day from Monday to Friday in Indochina Time (UTC+7), other than a holiday Greypillar lists for that year at /legal/working-days, unless the Order Form sets other working days for that order.
 
 ## 2 Key Terms {#key-terms status=planned}
 

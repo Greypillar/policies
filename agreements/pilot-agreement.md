@@ -9,14 +9,15 @@ title: Pilot agreement
 summary: The agreement for a 30-day paid pilot, in which Greypillar sets up and carries one real piece of a customer's work. It is the Common Paper Pilot Agreement, version 1.1, with Greypillar's own terms set out as named changes on its order form.
 banner: "Draft. Not offered to anyone yet."
 record:
-  Version: "0.2"
+  Version: "0.3"
   State: Draft
   Effective: Not set
-  Updated: 1 December 2026
+  Updated: 12 December 2026
   Reviewed: Written by Greypillar. Not yet reviewed by outside counsel.
   Governing text: English
   Standard terms: Common Paper Pilot Agreement, version 1.1
 changes:
+  - {version: "0.3", date: "12 December 2026", text: "Section 1.5: a Working Day is Monday to Friday in Indochina Time, other than the holidays listed for the year at /legal/working-days, the same as the customer agreement."}
   - {version: "0.2", date: "1 December 2026", text: "Section 9's plain words: what Greypillar keeps from your workspace content (counts and timings that contain none of it). \"Cannot identify you\" is removed, since counts kept per account identify the account."}
   - {version: "0.1", date: "14 November 2026", text: "First published draft."}
 sources:
@@ -40,7 +41,7 @@ sources:
 
 1.4 The notes headed "In plain words" are reading aids. They are not part of the Agreement and do not change its meaning. English governs; translations carry the same meaning.
 
-1.5 "Working Day" means a day other than a weekend or a public holiday in Thailand.
+1.5 "Working Day" means a day from Monday to Friday in Indochina Time (UTC+7), other than a holiday Greypillar lists for that year at /legal/working-days, unless the Order Form sets other working days for that pilot.
 
 ## 2 Order Form {#order-form status=planned}
 
